@@ -1,0 +1,424 @@
+# KANJI del corso — schede originali: kanji | livello | significato | lettura on (katakana) | lettura kun (hiragana, okurigana dopo ".")
+# Sono indicate solo le letture più utili ai livelli del corso.
+願|N5|desiderio; chiedere|ガン|ねが.う
+私|N5|io; privato|シ|わたし
+名|N5|nome|メイ・ミョウ|な
+前|N5|davanti; prima|ゼン|まえ
+学|N5|studio; imparare|ガク|まな.ぶ
+生|N5|vita; nascere; studente|セイ・ショウ|い.きる・う.まれる
+先|N5|prima; precedente|セン|さき
+日|N5|giorno; sole|ニチ・ジツ|ひ・か
+本|N5|libro; origine|ホン|もと
+人|N5|persona|ジン・ニン|ひと
+国|N5|paese; nazione|コク|くに
+会|N5|incontrare; riunione|カイ|あ.う
+社|N5|società; santuario|シャ|やしろ
+員|N5|membro; addetto|イン|
+大|N5|grande|ダイ・タイ|おお.きい
+友|N5|amico|ユウ|とも
+何|N5|che cosa|カ|なに・なん
+一|N5|uno|イチ|ひと.つ
+二|N5|due|ニ|ふた.つ
+三|N5|tre|サン|みっ.つ
+四|N5|quattro|シ|よん・よっ.つ
+五|N5|cinque|ゴ|いつ.つ
+六|N5|sei|ロク|むっ.つ
+七|N5|sette|シチ|なな.つ
+八|N5|otto|ハチ|やっ.つ
+九|N5|nove|キュウ・ク|ここの.つ
+十|N5|dieci|ジュウ|とお
+百|N5|cento|ヒャク|
+千|N5|mille|セン|ち
+円|N5|yen; cerchio|エン|まる.い
+時|N5|ora; tempo|ジ|とき
+分|N5|minuto; parte; capire|ブン・フン|わ.かる・わ.ける
+半|N5|metà|ハン|なか.ば
+今|N5|adesso|コン|いま
+明|N5|luminoso; chiaro|メイ|あか.るい
+昨|N5|ieri; precedente|サク|
+午|N5|mezzogiorno|ゴ|
+後|N5|dopo; dietro|ゴ・コウ|うし.ろ・あと
+年|N5|anno|ネン|とし
+誕|N5|nascita|タン|
+家|N5|casa; famiglia|カ・ケ|いえ・うち
+族|N5|tribù; famiglia|ゾク|
+父|N5|padre|フ|ちち
+母|N5|madre|ボ|はは
+兄|N5|fratello maggiore|ケイ|あに
+姉|N5|sorella maggiore|シ|あね
+弟|N5|fratello minore|ダイ・テイ|おとうと
+妹|N5|sorella minore|マイ|いもうと
+子|N5|bambino; figlio|シ|こ
+小|N5|piccolo|ショウ|ちい.さい・こ
+高|N5|alto; caro|コウ|たか.い
+安|N5|economico; tranquillo|アン|やす.い
+新|N5|nuovo|シン|あたら.しい
+古|N5|vecchio|コ|ふる.い
+若|N5|giovane|ジャク|わか.い
+元|N5|origine|ゲン・ガン|もと
+気|N5|spirito; energia; aria|キ|
+親|N5|genitore; intimo|シン|おや・した.しい
+切|N5|tagliare|セツ|き.る
+優|N5|gentile; eccellente|ユウ|やさ.しい
+背|N5|schiena; statura|ハイ|せ
+髪|N5|capelli|ハツ|かみ
+長|N5|lungo; capo|チョウ|なが.い
+短|N5|corto|タン|みじか.い
+部|N5|parte; reparto|ブ|
+屋|N5|tetto; negozio|オク|や
+台|N5|piattaforma; supporto|ダイ・タイ|
+所|N5|luogo|ショ|ところ
+机|N5|scrivania|キ|つくえ
+窓|N5|finestra|ソウ|まど
+住|N5|abitare|ジュウ|す.む
+広|N5|ampio|コウ|ひろ.い
+狭|N5|stretto|キョウ|せま.い
+静|N5|tranquillo|セイ|しず.か
+上|N5|sopra|ジョウ|うえ・あ.がる
+下|N5|sotto|カ・ゲ|した・さ.がる
+中|N5|dentro; mezzo|チュウ|なか
+横|N5|lato; orizzontale|オウ|よこ
+近|N5|vicino|キン|ちか.い
+財|N5|ricchezza|ザイ・サイ|
+布|N5|stoffa|フ|ぬの
+猫|N5|gatto|ビョウ|ねこ
+犬|N5|cane|ケン|いぬ
+食|N5|mangiare; cibo|ショク|た.べる
+飲|N5|bere|イン|の.む
+飯|N5|riso cotto; pasto|ハン|めし
+水|N5|acqua|スイ|みず
+茶|N5|tè|チャ・サ|
+牛|N5|bovino; mucca|ギュウ|うし
+乳|N5|latte; seno|ニュウ|ちち
+肉|N5|carne|ニク|
+魚|N5|pesce|ギョ|さかな
+野|N5|campo; selvatico|ヤ|の
+菜|N5|verdura|サイ|な
+果|N5|frutto; risultato|カ|は.たす
+物|N5|cosa|ブツ・モツ|もの
+卵|N5|uovo|ラン|たまご
+朝|N5|mattina|チョウ|あさ
+昼|N5|mezzogiorno; giorno|チュウ|ひる
+晩|N5|sera|バン|
+好|N5|piacere|コウ|す.き
+嫌|N5|detestare|ケン|きら.い
+甘|N5|dolce|カン|あま.い
+辛|N5|piccante; duro|シン|から.い
+作|N5|fare; creare|サク|つく.る
+料|N5|tariffa; materiale|リョウ|
+理|N5|ragione; logica|リ|
+起|N5|alzarsi; svegliare|キ|お.きる
+寝|N5|dormire|シン|ね.る
+行|N5|andare|コウ・ギョウ|い.く・おこな.う
+来|N5|venire|ライ|く.る
+帰|N5|tornare|キ|かえ.る
+働|N5|lavorare|ドウ|はたら.く
+毎|N5|ogni|マイ|
+夜|N5|notte|ヤ|よる
+仕|N5|servire|シ|つか.える
+事|N5|cosa; fatto|ジ|こと
+始|N5|cominciare|シ|はじ.まる・はじ.める
+終|N5|finire|シュウ|お.わる
+月|N5|luna; mese|ゲツ・ガツ|つき
+曜|N5|giorno della settimana|ヨウ|
+火|N5|fuoco|カ|ひ
+木|N5|albero; legno|モク・ボク|き
+金|N5|oro; denaro|キン|かね
+土|N5|terra|ド|つち
+週|N5|settimana|シュウ|
+末|N5|fine|マツ|すえ
+休|N5|riposare|キュウ|やす.む
+忙|N5|occupato|ボウ|いそが.しい
+駅|N5|stazione|エキ|
+店|N5|negozio|テン|みせ
+銀|N5|argento|ギン|
+病|N5|malattia|ビョウ|やまい
+院|N5|istituto|イン|
+校|N5|scuola|コウ|
+公|N5|pubblico|コウ|おおやけ
+園|N5|giardino; parco|エン|その
+図|N5|disegno; mappa|ズ・ト|はか.る
+書|N5|scrivere|ショ|か.く
+館|N5|edificio|カン|
+郵|N5|posta|ユウ|
+便|N5|comodità; posta|ベン・ビン|たよ.り
+局|N5|ufficio|キョク|
+町|N5|città; quartiere|チョウ|まち
+道|N5|strada; via|ドウ|みち
+右|N5|destra|ウ・ユウ|みぎ
+左|N5|sinistra|サ|ひだり
+電|N5|elettricità|デン|
+車|N5|veicolo|シャ|くるま
+自|N5|sé stesso|ジ・シ|みずか.ら
+転|N5|girare; rotolare|テン|ころ.ぶ
+歩|N5|camminare|ホ|ある.く
+乗|N5|salire (su un mezzo)|ジョウ|の.る
+買|N5|comprare|バイ|か.う
+遠|N5|lontano|エン|とお.い
+符|N5|segno; biglietto|フ|
+語|N5|lingua; parola|ゴ|かた.る
+英|N5|eccellente; Inghilterra|エイ|
+勉|N5|sforzo|ベン|
+強|N5|forte|キョウ|つよ.い
+読|N5|leggere|ドク|よ.む
+教|N5|insegnare|キョウ|おし.える
+宿|N5|alloggio|シュク|やど
+題|N5|tema; titolo|ダイ|
+試|N5|provare|シ|ため.す
+験|N5|verifica; prova|ケン|
+漢|N5|Cina (Han)|カン|
+字|N5|carattere; lettera|ジ|
+辞|N5|parola; dimettersi|ジ|や.める
+言|N5|dire; parola|ゲン・ゴン|い.う・こと
+葉|N5|foglia|ヨウ|は
+話|N5|parlare; racconto|ワ|はな.す・はなし
+聞|N5|sentire; chiedere|ブン|き.く
+見|N5|vedere|ケン|み.る
+手|N5|mano|シュ|て
+紙|N5|carta|シ|かみ
+番|N5|numero; turno|バン|
+号|N5|numero|ゴウ|
+質|N5|qualità; domanda|シツ|
+問|N5|domanda; problema|モン|と.う
+答|N5|risposta|トウ|こた.える
+待|N5|aspettare|タイ|ま.つ
+写|N5|copiare; ritrarre|シャ|うつ.す
+真|N5|vero; puro|シン|ま
+趣|N5|gusto; interesse|シュ|おもむき
+味|N5|sapore|ミ|あじ
+音|N5|suono|オン|おと
+楽|N5|piacere; musica|ガク・ラク|たの.しい
+映|N5|proiettare; riflettere|エイ|うつ.る
+画|N5|immagine; quadro|ガ・カク|
+泳|N5|nuotare|エイ|およ.ぐ
+遊|N5|giocare|ユウ|あそ.ぶ
+歌|N5|canzone; cantare|カ|うた・うた.う
+緒|N5|inizio; legame|ショ|お
+撮|N5|fotografare|サツ|と.る
+天|N5|cielo|テン|あめ
+雨|N5|pioggia|ウ|あめ
+雪|N5|neve|セツ|ゆき
+降|N5|scendere; cadere (pioggia)|コウ|ふ.る・お.りる
+暑|N5|caldo (clima)|ショ|あつ.い
+寒|N5|freddo|カン|さむ.い
+暖|N5|tiepido|ダン|あたた.かい
+涼|N5|fresco|リョウ|すず.しい
+春|N5|primavera|シュン|はる
+夏|N5|estate|カ|なつ
+秋|N5|autunno|シュウ|あき
+冬|N5|inverno|トウ|ふゆ
+海|N5|mare|カイ|うみ
+山|N5|montagna|サン|やま
+花|N5|fiore|カ|はな
+悪|N5|cattivo|アク|わる.い
+旅|N4|viaggio|リョ|たび
+空|N4|cielo; vuoto|クウ|そら・あ.く
+港|N4|porto|コウ|みなと
+飛|N4|volare|ヒ|と.ぶ
+機|N4|macchina; occasione|キ|はた
+泊|N4|pernottare|ハク|と.まる
+予|N4|prima; in anticipo|ヨ|
+約|N4|promessa; circa|ヤク|
+地|N4|terra; suolo|チ・ジ|
+荷|N4|carico; bagaglio|カ|に
+重|N4|pesante|ジュウ|おも.い・かさ.ねる
+軽|N4|leggero|ケイ|かる.い
+外|N4|fuori; straniero|ガイ|そと・ほか
+観|N4|osservare|カン|
+光|N4|luce|コウ|ひかり・ひか.る
+有|N4|avere; esistere|ユウ|あ.る
+着|N4|indossare; arrivare|チャク|き.る・つ.く
+出|N4|uscire|シュツ|で.る・だ.す
+換|N4|cambiare|カン|か.える
+急|N4|urgente; affrettarsi|キュウ|いそ.ぐ
+遅|N4|tardi; lento|チ|おそ.い・おく.れる
+早|N4|presto|ソウ|はや.い
+間|N4|intervallo; tra|カン・ケン|あいだ・ま
+幹|N4|tronco|カン|みき
+線|N4|linea|セン|
+鉄|N4|ferro|テツ|
+利|N4|vantaggio|リ|
+不|N4|non; negazione|フ・ブ|
+服|N4|abito; vestiti|フク|
+脱|N4|togliere|ダツ|ぬ.ぐ
+帽|N4|cappello|ボウ|
+似|N4|somigliare|ジ|に.る
+合|N4|unire; adattarsi|ゴウ|あ.う
+赤|N4|rosso|セキ|あか
+青|N4|blu; verde|セイ|あお
+白|N4|bianco|ハク|しろ
+黒|N4|nero|コク|くろ
+黄|N4|giallo|コウ・オウ|き
+色|N4|colore|ショク|いろ
+払|N4|pagare|フツ|はら.う
+売|N4|vendere|バイ|う.る
+値|N4|valore; prezzo|チ|ね
+段|N4|gradino; livello|ダン|
+選|N4|scegliere|セン|えら.ぶ
+体|N4|corpo|タイ|からだ
+頭|N4|testa|トウ・ズ|あたま
+目|N4|occhio|モク|め
+耳|N4|orecchio|ジ|みみ
+口|N4|bocca|コウ|くち
+足|N4|piede; gamba; bastare|ソク|あし・た.りる
+腹|N4|pancia|フク|はら
+痛|N4|dolore|ツウ|いた.い
+疲|N4|stanchezza|ヒ|つか.れる
+洗|N4|lavare|セン|あら.う
+風|N4|vento; stile|フウ|かぜ
+邪|N4|malvagio|ジャ|
+熱|N4|calore; febbre|ネツ|あつ.い
+薬|N4|medicina|ヤク|くすり
+医|N4|medicina (scienza)|イ|
+者|N4|persona (che fa)|シャ|もの
+丈|N4|statura; robusto|ジョウ|たけ
+夫|N4|marito; uomo|フ・フウ|おっと
+治|N4|curare; governare|ジ・チ|なお.る・おさ.める
+歯|N4|dente|シ|は
+心|N4|cuore; mente|シン|こころ
+配|N4|distribuire|ハイ|くば.る
+定|N4|stabilire|テイ|さだ.める
+計|N4|misurare; piano|ケイ|はか.る
+練|N4|allenare|レン|ね.る
+習|N4|imparare|シュウ|なら.う
+弾|N4|suonare; proiettile|ダン|ひ.く
+集|N4|raccogliere|シュウ|あつ.める
+興|N4|interesse; divertimento|キョウ|
+文|N4|frase; scrittura|ブン|ふみ
+化|N4|cambiare; trasformare|カ|ば.ける
+誘|N4|invitare|ユウ|さそ.う
+束|N4|fascio; legare|ソク|たば
+議|N4|discussione|ギ|
+給|N4|fornire; salario|キュウ|
+残|N4|restare|ザン|のこ.る
+業|N4|lavoro; industria|ギョウ|わざ
+経|N4|passare; amministrare|ケイ|へ.る
+説|N4|spiegare; teoria|セツ|と.く
+調|N4|esaminare; tono|チョウ|しら.べる
+続|N4|continuare|ゾク|つづ.く
+伝|N4|trasmettere|デン|つた.える
+面|N4|viso; superficie|メン|おもて
+接|N4|contatto|セツ|
+準|N4|norma|ジュン|
+備|N4|preparare|ビ|そな.える
+必|N4|necessariamente|ヒツ|かなら.ず
+要|N4|necessario|ヨウ|い.る
+失|N4|perdere|シツ|うしな.う
+敗|N4|sconfitta|ハイ|やぶ.れる
+連|N4|collegare|レン|つ.れる
+絡|N4|intrecciare|ラク|から.む
+決|N4|decidere|ケツ|き.める
+頑|N4|ostinato|ガン|
+張|N4|tendere|チョウ|は.る
+嬉|N4|gioia|キ|うれ.しい
+悲|N4|tristezza|ヒ|かな.しい
+寂|N4|solitudine|ジャク|さび.しい
+怖|N4|paura|フ|こわ.い
+恥|N4|vergogna|チ|は.ずかしい
+怒|N4|rabbia|ド|おこ.る
+笑|N4|ridere|ショウ|わら.う
+泣|N4|piangere|キュウ|な.く
+持|N4|tenere; avere con sé|ジ|も.つ
+思|N4|pensare|シ|おも.う
+考|N4|riflettere|コウ|かんが.える
+意|N4|intenzione; significato|イ|
+賛|N4|approvare|サン|
+成|N4|diventare; realizzare|セイ|な.る
+反|N4|opposto|ハン|
+対|N4|contro; coppia|タイ|
+晴|N4|sereno|セイ|は.れる
+由|N4|motivo; origine|ユ・ユウ|よし
+引|N4|tirare|イン|ひ.く
+越|N4|oltrepassare|エツ|こ.す
+賃|N4|affitto; compenso|チン|
+隣|N4|vicino; accanto|リン|となり
+捨|N4|buttare|シャ|す.てる
+掃|N4|spazzare|ソウ|は.く
+除|N4|togliere|ジョ|のぞ.く
+濯|N4|lavare (panni)|タク|
+壊|N4|rompere|カイ|こわ.れる
+直|N4|diritto; riparare|チョク|なお.す
+市|N4|città; mercato|シ|いち
+役|N4|ruolo; servizio|ヤク|
+類|N4|tipo; genere|ルイ|
+送|N4|mandare|ソウ|おく.る
+届|N4|consegnare|カイ|とど.く
+受|N4|ricevere|ジュ|う.ける
+付|N4|attaccare|フ|つ.ける
+度|N4|volta; grado|ド|たび
+登|N4|salire|トウ|のぼ.る
+初|N4|primo; inizio|ショ|はじ.め
+留|N4|fermare; trattenere|リュウ|と.める
+祭|N4|festa|サイ|まつ.り
+寺|N4|tempio|ジ|てら
+神|N4|divinità|シン・ジン|かみ
+忘|N4|dimenticare|ボウ|わす.れる
+覚|N4|ricordare; svegliarsi|カク|おぼ.える
+昔|N4|un tempo|セキ|むかし
+暇|N4|tempo libero|カ|ひま
+川|N4|fiume|セン|かわ
+震|N4|tremare|シン|ふる.える
+故|N4|causa; defunto|コ|ゆえ
+警|N4|avvertire|ケイ|
+察|N4|ispezionare|サツ|
+世|N4|mondo; generazione|セ・セイ|よ
+界|N4|confine; mondo|カイ|
+環|N4|anello|カン|
+境|N4|confine|キョウ|さかい
+守|N4|proteggere|シュ|まも.る
+規|N4|norma|キ|
+則|N4|regola|ソク|
+増|N4|aumentare|ゾウ|ふ.える
+減|N4|diminuire|ゲン|へ.る
+多|N4|molti|タ|おお.い
+少|N4|pochi|ショウ|すく.ない・すこ.し
+就|N3|assumere (un incarico)|シュウ|つ.く
+職|N3|impiego|ショク|
+報|N3|notizia; ricompensa|ホウ|
+告|N3|annunciare|コク|つ.げる
+司|N3|dirigere|シ|
+結|N3|legare; concludere|ケツ|むす.ぶ
+締|N3|chiudere; stringere|テイ|し.める
+責|N3|responsabilità|セキ|せ.める
+任|N3|incarico|ニン|まか.せる
+刻|N3|incidere; momento|コク|きざ.む
+慣|N3|abituarsi|カン|な.れる
+坊|N3|monaco; bambino|ボウ|
+比|N3|confrontare|ヒ|くら.べる
+価|N3|valore|カ|あたい
+確|N3|certo|カク|たし.か
+将|N3|futuro; comandante|ショウ|
+通|N3|passare; comunicare|ツウ|とお.る・かよ.う
+訳|N3|traduzione; motivo|ヤク|わけ
+信|N3|fiducia|シン|
+我|N3|io; sé|ガ|われ
+慢|N3|pigrizia; orgoglio|マン|
+課|N2|sezione; compito|カ|
+策|N2|piano; misura|サク|
+政|N2|politica|セイ|まつりごと
+府|N2|governo; prefettura|フ|
+発|N2|partire; emettere|ハツ|
+表|N2|superficie; esprimere|ヒョウ|おもて・あらわ.す
+再|N2|di nuovo|サイ|ふたた.び
+用|N2|uso|ヨウ|もち.いる
+違|N2|differire|イ|ちが.う
+景|N2|scenario|ケイ|
+回|N2|girare; volta|カイ|まわ.る
+復|N2|ritornare; ripristinare|フク|
+余|N1|eccedenza|ヨ|あま.る
+儀|N1|cerimonia; regola|ギ|
+止|N1|fermare|シ|と.まる
+得|N1|ottenere|トク|え.る
+命|N1|vita; ordine|メイ|いのち
+令|N1|ordine; comando|レイ|
+従|N1|seguire; obbedire|ジュウ|したが.う
+懸|N1|appendere; preoccuparsi|ケン・ケ|か.ける
+念|N1|pensiero; sentimento|ネン|
+借|N1|prendere in prestito|シャク|か.りる
+猿|N1|scimmia|エン|さる
+落|N1|cadere|ラク|お.ちる
+腑|N1|viscere|フ|
+石|N1|pietra|セキ|いし
+鳥|N1|uccello|チョウ|とり
+漏|N1|filtrare; perdere|ロウ|も.れる
+美|N1|bellezza|ビ|うつく.しい

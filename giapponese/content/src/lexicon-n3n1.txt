@@ -1,0 +1,52 @@
+# LESSICO N3–N1 (giapponese) — contenuti iniziali originali. Formato: vedi lexicon-n5.txt
+
+# ---------- N3 · 仕事 と 意見
+n3-1-1 | 就職[しゅうしょく]する | verbo | suru | trovare lavoro; essere assunto | 大学[だいがく] を 出[で]て 、 銀行[ぎんこう] に 就職[しゅうしょく]しました 。 | Dopo l'università sono stato assunto in una banca. | - | - | pcic=lavoro
+n3-1-1 | 部長[ぶちょう] | sust | - | capo reparto; direttore | 部長[ぶちょう] に 報告[ほうこく]しなければ なりません 。 | Devo fare rapporto al capo reparto. | - | - | pcic=lavoro
+n3-1-1 | 報告[ほうこく]する | verbo | suru | riferire; fare rapporto | 結果[けっか] を 上司[じょうし] に 報告[ほうこく]しました 。 | Ho riferito il risultato al mio superiore. | - | - | pcic=lavoro
+n3-1-1 | 上司[じょうし] | sust | - | superiore (sul lavoro) | 上司[じょうし] に ほめられました 。 | Sono stato lodato dal mio superiore. | - | - | gr=ukemi;;pcic=lavoro
+n3-1-1 | 結果[けっか] | sust | - | risultato | 試験[しけん] の 結果[けっか] は 来週[らいしゅう] 分[わ]かります 。 | Il risultato dell'esame si saprà la settimana prossima. | - | - | -
+n3-1-1 | 締[し]め切[き]り | sust | - | scadenza | 締[し]め切[き]り に 間[ま]に合[あ]う ように 頑張[がんば]ります 。 | Mi impegno per rispettare la scadenza. | - | - | gr=you-ni
+n3-1-1 | 責任[せきにん] | sust | - | responsabilità | この 仕事[しごと] は 責任[せきにん] が 重[おも]い です 。 | Questo lavoro comporta molta responsabilità. | - | - | -
+n3-1-1 | 任[まか]せる | verbo | ichidan | affidare | この 仕事[しごと] は 私[わたし] に 任[まか]せて ください 。 | Mi affidi pure questo lavoro. | - | - | -
+n3-1-1 | 遅刻[ちこく]する | verbo | suru | arrivare in ritardo | 寝坊[ねぼう]して 、 会社[かいしゃ] に 遅刻[ちこく]して しまいました 。 | Ho dormito troppo e purtroppo sono arrivato tardi in ufficio. | - | - | gr=te-shimau
+n3-1-1 | 慣[な]れる | verbo | ichidan | abituarsi | 新[あたら]しい 仕事[しごと] に もう 慣[な]れました 。 | Mi sono già abituato al nuovo lavoro. | - | - | -
+n3-1-1 | 寝坊[ねぼう]する | verbo | suru | dormire troppo | 今朝[けさ] は 寝坊[ねぼう]して しまいました 。 | Stamattina ho dormito troppo. | - | - | gr=te-shimau
+n3-1-2 | 意見[いけん]を言[い]う | expr | - | esprimere un'opinione | 会議[かいぎ] で 意見[いけん] を 言[い]う の は 難[むずか]しい です 。 | È difficile esprimere la propria opinione in riunione. | - | - | -
+n3-1-2 | 比[くら]べる | verbo | ichidan | confrontare | 去年[きょねん] と 比[くら]べて 、 物価[ぶっか] が 上[あ]がりました 。 | Rispetto all'anno scorso i prezzi sono saliti. | - | - | -
+n3-1-2 | 物価[ぶっか] | sust | - | costo della vita; prezzi | 東京[とうきょう] は 物価[ぶっか] が 高[たか]い です 。 | A Tokyo il costo della vita è alto. | - | - | -
+n3-1-2 | 確[たし]か | agg | na | sicuro; certo; se non sbaglio | 確[たし]か 会議[かいぎ] は 三[さん] 時[じ] から です 。 | Se non sbaglio la riunione è dalle tre. | - | - | -
+n3-1-2 | 賛成[さんせい] | sust | - | approvazione; essere d'accordo | 私[わたし] は その 計画[けいかく] に 賛成[さんせい] です 。 | Sono favorevole a quel piano. | - | - | -
+n3-1-2 | 将来[しょうらい] | sust | - | futuro | 将来[しょうらい] 、 通訳[つうやく] に なりたい です 。 | In futuro vorrei diventare interprete. | - | - | -
+n3-1-2 | 通訳[つうやく] | sust | - | interprete; interpretariato | 彼女[かのじょ] は 会議[かいぎ] の 通訳[つうやく] を しました 。 | Lei ha fatto da interprete alla riunione. | - | - | -
+n3-1-2 | 自信[じしん] | sust | - | fiducia in sé | 日本語[にほんご] に 少[すこ]し 自信[じしん] が つきました 。 | Ho acquistato un po' di fiducia nel mio giapponese. | - | - | -
+n3-1-2 | 我慢[がまん]する | verbo | suru | sopportare; trattenersi | 痛[いた]かった けど 、 我慢[がまん]しました 。 | Faceva male, ma ho sopportato. | - | - | -
+
+# ---------- N2 · 社会 と 環境
+n2-1-1 | 環境問題[かんきょうもんだい] | sust | - | problemi ambientali | 環境問題[かんきょうもんだい] は 世界[せかい] 共通[きょうつう] の 課題[かだい] だ 。 | I problemi ambientali sono una sfida comune a tutto il mondo. | - | - | -
+n2-1-1 | 課題[かだい] | sust | - | sfida; tema; compito | 少子化[しょうしか] は 日本[にほん] の 大[おお]きな 課題[かだい] だ 。 | La denatalità è una grande sfida per il Giappone. | - | - | -
+n2-1-1 | 少子化[しょうしか] | sust | - | denatalità; calo delle nascite | 少子化[しょうしか] が 進[すす]んでいる 。 | La denatalità sta avanzando. | - | - | -
+n2-1-1 | 対策[たいさく] | sust | - | contromisure | 政府[せいふ] は 新[あたら]しい 対策[たいさく] を 発表[はっぴょう]した 。 | Il governo ha annunciato nuove misure. | - | - | -
+n2-1-1 | 政府[せいふ] | sust | - | governo | 政府[せいふ] の 発表[はっぴょう] に よる と 、 景気[けいき] は 回復[かいふく]している 。 | Secondo il governo, l'economia si sta riprendendo. | - | - | gr=ni-yoru-to
+n2-1-1 | 発表[はっぴょう]する | verbo | suru | annunciare; presentare | 研究[けんきゅう] の 結果[けっか] を 発表[はっぴょう]した 。 | Ha presentato i risultati della ricerca. | - | - | -
+n2-1-1 | 減少[げんしょう]する | verbo | suru | diminuire (formale) | 人口[じんこう] が 減少[げんしょう]している 。 | La popolazione sta diminuendo. | - | - | -
+n2-1-1 | 人口[じんこう] | sust | - | popolazione | 東京[とうきょう] の 人口[じんこう] は 約[やく] 千四百万[せんよんひゃくまん] 人[にん] だ 。 | La popolazione di Tokyo è di circa quattordici milioni. | - | - | -
+n2-1-1 | 再利用[さいりよう]する | verbo | suru | riutilizzare | 紙[かみ] を 再利用[さいりよう]する こと が 大切[たいせつ] だ 。 | È importante riutilizzare la carta. | - | sai- | -
+n2-1-1 | 違[ちが]いない | expr | - | deve essere; sicuramente | 彼[かれ] は 日本人[にほんじん] に 違[ちが]いない 。 | Lui deve essere giapponese. | - | - | gr=ni-chigainai;;note=Esprime forte certezza: 〜に違いない.
+n2-1-1 | 景気[けいき] | sust | - | congiuntura economica | 景気[けいき] が よく なって きた 。 | L'economia ha cominciato a migliorare. | - | - | -
+n2-1-1 | 回復[かいふく]する | verbo | suru | riprendersi; guarire | 景気[けいき] が 回復[かいふく]した 。 | L'economia si è ripresa. | - | - | -
+
+# ---------- N1 · 論説 と 慣用句
+n1-1-1 | 余儀[よぎ]なくされる | expr | ichidan | essere costretti a | 台風[たいふう] の ため 、 試合[しあい] は 中止[ちゅうし] を 余儀[よぎ]なくされた 。 | A causa del tifone la partita è stata necessariamente annullata. | - | - | gr=yogi-naku
+n1-1-1 | 中止[ちゅうし] | sust | - | annullamento; sospensione | 雨[あめ] で 花火[はなび] 大会[たいかい] が 中止[ちゅうし] に なった 。 | Lo spettacolo pirotecnico è stato annullato per la pioggia. | - | - | -
+n1-1-1 | ざるを得[え]ない | expr | - | non poter fare a meno di | 上司[じょうし] の 命令[めいれい] なら 、 従[したが]わ ざるを得[え]ない 。 | Se è un ordine del superiore, non posso che obbedire. | - | - | gr=zaru-wo-enai;;note=Verbo in forma -ない senza ない + ざるを得ない. する → せざるを得ない.
+n1-1-1 | 命令[めいれい] | sust | - | ordine; comando | 命令[めいれい] に 従[したが]う 。 | Obbedire agli ordini. | - | - | -
+n1-1-1 | 従[したが]う | verbo | godan | obbedire; seguire | 規則[きそく] に 従[したが]って ください 。 | Seguite le regole. | - | - | -
+n1-1-1 | 懸念[けねん] | sust | - | preoccupazione; timore (formale) | 景気[けいき] の 悪化[あっか] が 懸念[けねん] されている 。 | Si teme un peggioramento dell'economia. | - | - | -
+n1-1-1 | 悪化[あっか]する | verbo | suru | peggiorare | 病状[びょうじょう] が 悪化[あっか]した 。 | Le condizioni del malato sono peggiorate. | - | - | -
+n1-1-1 | 猫[ねこ]の手[て]も借[か]りたい | expr | - | essere oberati di lavoro | 年末[ねんまつ] は 猫[ねこ] の 手[て] も 借[か]りたい ほど 忙[いそが]しい 。 | A fine anno si è così occupati che si prenderebbe in prestito anche la zampa del gatto. | - | - | gr=kanyouku;;note=Letteralmente: "vorrei prendere in prestito anche la zampa del gatto".
+n1-1-1 | 猿[さる]も木[き]から落[お]ちる | expr | - | anche i migliori sbagliano | 先生[せんせい] も 間違[まちが]える 。 猿[さる] も 木[き] から 落[お]ちる 。 | Anche il professore sbaglia: anche le scimmie cadono dagli alberi. | - | - | gr=kanyouku
+n1-1-1 | 腑[ふ]に落[お]ちない | expr | - | non convincere; non tornare | 彼[かれ] の 説明[せつめい] は どうも 腑[ふ]に落[お]ちない 。 | La sua spiegazione non mi convince affatto. | - | - | gr=kanyouku
+n1-1-1 | 一石二鳥[いっせきにちょう] | expr | - | prendere due piccioni con una fava | 自転車[じてんしゃ] 通勤[つうきん] は 健康[けんこう] に も 環境[かんきょう] に も いい 、 一石二鳥[いっせきにちょう] だ 。 | Andare al lavoro in bici fa bene alla salute e all'ambiente: due piccioni con una fava. | - | - | gr=kanyouku
+n1-1-1 | 木漏[こも]れ日[び] | sust | - | luce che filtra tra le foglie | 森[もり] の 中[なか] で 木漏[こも]れ日[び] が 美[うつく]しかった 。 | Nel bosco la luce che filtrava tra le foglie era bellissima. | - | - | note=Parola spesso citata come "intraducibile".
+n1-1-1 | 美[うつく]しい | agg | i | bello (letterario) | 美[うつく]しい 景色[けしき] です ね 。 | Che bel paesaggio. | - | - | -

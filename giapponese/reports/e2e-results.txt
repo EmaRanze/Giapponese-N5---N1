@@ -1,0 +1,17 @@
+✓ Avvio e Home
+✓ Navigazione dalla barra inferiore
+✓ Lezione: aggiunta parole ed esercizi con correzione
+✓ Flashcard: ripasso con valutazione e intervalli
+✓ Storia: traduzioni nascoste, popup, aggiunta alla memoria, colori
+✓ Correttore: diagnosi dakuten e っ piccolo, romaji e lacune
+✓ Memoria personale: elenco e scheda con statistiche
+✓ Persistenza: i progressi sopravvivono alla ricarica
+✓ Backup e ripristino
+✓ Tema scuro
+✓ Percorso e test di unità
+✓ Simulazione JLPT N5 completa (4 sezioni, punteggio con soglie)
+✓ Temi del lessico: elenco, dettaglio e collegamento dalla scheda
+✓ Autodiagnosi interna
+✓ Nessun errore JavaScript durante i test
+
+15/15

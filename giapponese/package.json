@@ -1,0 +1,1 @@
+{"name":"giapponese","version":"1.0.0","private":true,"type":"module","scripts":{"content":"node tools/build-content.mjs","test":"node --test tests/unit/*.test.mjs","e2e":"node tests/e2e/run.mjs","serve":"node tools/serve.mjs"}}

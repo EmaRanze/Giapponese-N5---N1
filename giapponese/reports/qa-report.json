@@ -1,0 +1,303 @@
+{
+ "summary": {
+  "generatedAt": "2026-12-10T08:29:43.957Z",
+  "agents": [
+   {
+    "id": "linguista",
+    "name": "Agente 1 – Linguista giapponese"
+   },
+   {
+    "id": "insegnante-dele",
+    "name": "Agente 2 – Insegnante JLPT"
+   },
+   {
+    "id": "specialista-apprendimento",
+    "name": "Agente 3 – Specialista di apprendimento"
+   },
+   {
+    "id": "verificatore-traduzioni",
+    "name": "Agente 4 – Verificatore delle traduzioni"
+   },
+   {
+    "id": "database-memoria",
+    "name": "Agente 5 – Database e memoria"
+   },
+   {
+    "id": "qa-testing",
+    "name": "Agente 6 – QA e testing"
+   },
+   {
+    "id": "coordinatore",
+    "name": "Agente 7 – Coordinatore"
+   }
+  ],
+  "totals": {
+   "lexicon": {
+    "total": 476,
+    "published": 476,
+    "da-revisionare": 476,
+    "verificato": 0
+   },
+   "stories": {
+    "total": 12,
+    "published": 12
+   },
+   "grammar": {
+    "total": 40
+   },
+   "errors": 0,
+   "warnings": 0
+  },
+  "excluded": [],
+  "structuralErrors": 0,
+  "authorized": true
+ },
+ "findings": [
+  {
+   "agent": "linguista",
+   "severity": "info",
+   "target": "lexicon:減る",
+   "message": "減る: verbo godan in -iru/-eru (eccezione nota)."
+  },
+  {
+   "agent": "linguista",
+   "severity": "info",
+   "target": "lexicon:帰る",
+   "message": "帰る: verbo godan in -iru/-eru (eccezione nota)."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n5-mario",
+   "message": "Copertura lessicale N5: 88%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n5-kazoku",
+   "message": "Copertura lessicale N5: 90%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n5-ichinichi",
+   "message": "Copertura lessicale N5: 85%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n5-resutoran",
+   "message": "Copertura lessicale N5: 84%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n4-kyoto",
+   "message": "Copertura lessicale N4: 76%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n4-kaze",
+   "message": "Copertura lessicale N4: 93%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n4-purezento",
+   "message": "Copertura lessicale N4: 92%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n4-hikkoshi",
+   "message": "Copertura lessicale N4: 78%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n3-shigoto",
+   "message": "Copertura lessicale N3: 76%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n3-tsuuyaku",
+   "message": "Copertura lessicale N3: 72%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n2-shoushika",
+   "message": "Copertura lessicale N2: 54%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "story:n1-komorebi",
+   "message": "Copertura lessicale N1: 50%."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Presentarsi e dati personali (自己紹介): 31 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Famiglia e amici (家族・友だち): 38 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Casa (家・住まい): 37 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Cibo e bevande (食べ物・飲み物): 31 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Acquisti e vestiti (買い物・服): 36 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Vita quotidiana (毎日の生活): 29 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Città e luoghi (町・場所): 15 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Trasporti e viaggi (交通・旅行): 39 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Scuola e studio (学校・勉強): 28 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Lavoro (仕事): 21 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Tempo libero e hobby (趣味・遊び): 32 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Corpo e salute (体・健康): 22 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Tempo atmosferico, stagioni e natura (天気・季節・自然): 26 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Emozioni e opinioni (気持ち・意見): 18 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Uffici e servizi (役所・サービス): 18 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Società e notizie (社会・ニュース): 16 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Cultura giapponese (日本の文化): 17 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Saluti ed espressioni di cortesia (あいさつ): 11 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Numeri e contatori (数・助数詞): 14 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Ore, giorni e date (時間・曜日): 36 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Colori (色): 6 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Paesi e lingue (国・言葉): 10 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "pcic:coverage",
+   "message": "Posizione nello spazio (位置): 13 voci N5–N4"
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "dele:N5",
+   "message": "Testo di lettura N5: 88% di parole riconosciute dal lessico del livello."
+  },
+  {
+   "agent": "insegnante-dele",
+   "severity": "info",
+   "target": "dele:N4",
+   "message": "Testo di lettura N4: 65% di parole riconosciute dal lessico del livello."
+  },
+  {
+   "agent": "specialista-apprendimento",
+   "severity": "info",
+   "target": "engine:srs",
+   "message": "Simulazione 60 giorni: carta difficile 63 ripassi, carta facile 3 ripassi."
+  },
+  {
+   "agent": "qa-testing",
+   "severity": "info",
+   "target": "engine:tests",
+   "message": "Test unitari superati: 17."
+  }
+ ]
+}

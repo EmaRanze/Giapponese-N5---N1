@@ -1,0 +1,195 @@
+# LESSICO N4 (giapponese) — contenuti originali. Formato: vedi lexicon-n5.txt
+
+# ---------- Unità 1: 旅行
+n4-1-1 | 旅行[りょこう] | sust | - | viaggio | 来月[らいげつ] 、 北海道[ほっかいどう] へ 旅行[りょこう] します 。 | Il mese prossimo faccio un viaggio in Hokkaidō. | - | - | -
+n4-1-1 | 空港[くうこう] | sust | - | aeroporto | 空港[くうこう] まで バス で 一[いち] 時間[じかん] です 。 | Fino all'aeroporto è un'ora di autobus. | - | - | -
+n4-1-1 | 飛行機[ひこうき] | sust | - | aereo | 飛行機[ひこうき] で 東京[とうきょう] へ 行[い]きます 。 | Vado a Tokyo in aereo. | - | - | -
+n4-1-1 | ホテル | sust | - | albergo | 駅[えき] の 近[ちか]く の ホテル に 泊[と]まりました 。 | Ho alloggiato in un albergo vicino alla stazione. | - | - | -
+n4-1-1 | 泊[と]まる | verbo | godan | pernottare; alloggiare | 京都[きょうと] で 旅館[りょかん] に 泊[と]まりたい です 。 | A Kyoto vorrei dormire in un ryokan. | - | - | gr=tai
+n4-1-1 | 予約[よやく]する | verbo | suru | prenotare | ホテル を 予約[よやく]しました 。 | Ho prenotato l'albergo. | - | - | -
+n4-1-1 | 地図[ちず] | sust | - | mappa; cartina | 地図[ちず] を 見[み]せて ください 。 | Mi faccia vedere la mappa, per favore. | - | - | -
+n4-1-1 | 荷物[にもつ] | sust | - | bagaglio | 荷物[にもつ] が 重[おも]い です 。 | Il bagaglio è pesante. | - | - | -
+n4-1-1 | 重[おも]い | agg | i | pesante | この かばん は 重[おも]い です 。 | Questa borsa è pesante. | - | - | -
+n4-1-1 | 軽[かる]い | agg | i | leggero | 軽[かる]い かばん が ほしい です 。 | Vorrei una borsa leggera. | - | - | -
+n4-1-1 | 外国[がいこく] | sust | - | estero; paese straniero | 外国[がいこく] へ 行[い]った こと が あります か 。 | Sei mai stato all'estero? | - | - | gr=ta-koto;;pcic=paesi
+n4-1-1 | 観光[かんこう] | sust | - | turismo | 京都[きょうと] は 観光[かんこう] で 有名[ゆうめい] です 。 | Kyoto è famosa per il turismo. | - | - | -
+n4-1-1 | 有名[ゆうめい] | agg | na | famoso | ここ は 有名[ゆうめい] な お寺[てら] です 。 | Questo è un tempio famoso. | - | - | -
+n4-1-2 | 着[つ]く | verbo | godan | arrivare | 電車[でんしゃ] は 三[さん] 時[じ] に 着[つ]きます 。 | Il treno arriva alle tre. | - | - | -
+n4-1-2 | 出[で]る | verbo | ichidan | uscire; partire | 七[しち] 時[じ] に 家[いえ] を 出[で]ます 。 | Esco di casa alle sette. | - | - | -
+n4-1-2 | 降[お]りる | verbo | ichidan | scendere (da un mezzo) | 次[つぎ] の 駅[えき] で 降[お]ります 。 | Scendo alla prossima stazione. | - | - | -
+n4-1-2 | 乗[の]り換[か]える | verbo | ichidan | cambiare (mezzo) | 新宿[しんじゅく] で 電車[でんしゃ] を 乗[の]り換[か]えます 。 | A Shinjuku cambio treno. | - | - | -
+n4-1-2 | 急[いそ]ぐ | verbo | godan | affrettarsi | 急[いそ]いで ください 、 電車[でんしゃ] が 来[き]ます 。 | Si sbrighi, arriva il treno. | - | - | -
+n4-1-2 | 遅[おそ]い | agg | i | tardi; lento | 今日[きょう] は 帰[かえ]り が 遅[おそ]く なります 。 | Oggi tornerò tardi. | - | - | -
+n4-1-2 | 早[はや]い | agg | i | presto | 明日[あした] は 早[はや]く 起[お]きます 。 | Domani mi alzo presto. | - | - | -
+n4-1-2 | 遅[おく]れる | verbo | ichidan | essere in ritardo | 電車[でんしゃ] が 十[じゅっ]分[ぷん] 遅[おく]れました 。 | Il treno è arrivato con dieci minuti di ritardo. | - | - | -
+n4-1-2 | 時間[じかん] | sust | - | tempo; ore | 時間[じかん] が ありません 。 | Non ho tempo. | - | - | -
+n4-1-2 | 新幹線[しんかんせん] | sust | - | shinkansen (treno superveloce) | 新幹線[しんかんせん] で 大阪[おおさか] へ 行[い]きました 。 | Sono andato a Osaka con lo shinkansen. | - | - | -
+n4-1-2 | 地下鉄[ちかてつ] | sust | - | metropolitana | 地下鉄[ちかてつ] は 便利[べんり] です 。 | La metropolitana è comoda. | - | - | -
+n4-1-2 | 便利[べんり] | agg | na | comodo; pratico | コンビニ は 便利[べんり] です ね 。 | I minimarket sono comodi, eh. | - | - | -
+n4-1-2 | 不便[ふべん] | agg | na | scomodo | この 町[まち] は 少[すこ]し 不便[ふべん] です 。 | Questa città è un po' scomoda. | - | fu- | -
+
+# ---------- Unità 2: 買い物 と 服
+n4-2-1 | 服[ふく] | sust | - | vestiti | 新[あたら]しい 服[ふく] を 買[か]いたい です 。 | Vorrei comprare vestiti nuovi. | - | - | gr=tai
+n4-2-1 | 着[き]る | verbo | ichidan | indossare (sopra la vita) | 今日[きょう] は 白[しろ]い シャツ を 着[き]ています 。 | Oggi indosso una camicia bianca. | - | - | note=Per pantaloni e scarpe si usa はく; per il cappello かぶる.
+n4-2-1 | はく | verbo | godan | indossare (pantaloni, scarpe) | 黒[くろ]い くつ を はいています 。 | Porto scarpe nere. | - | - | -
+n4-2-1 | 脱[ぬ]ぐ | verbo | godan | togliersi (vestiti, scarpe) | 家[いえ] に 入[はい]る 前[まえ] に くつ を 脱[ぬ]ぎます 。 | Prima di entrare in casa ci si toglie le scarpe. | - | - | -
+n4-2-1 | くつ | sust | - | scarpe | この くつ は 少[すこ]し 小[ちい]さい です 。 | Queste scarpe sono un po' piccole. | - | - | -
+n4-2-1 | シャツ | sust | - | camicia; maglietta | 青[あお]い シャツ が ほしい です 。 | Vorrei una camicia blu. | - | - | -
+n4-2-1 | 帽子[ぼうし] | sust | - | cappello | 夏[なつ] は 帽子[ぼうし] を かぶります 。 | D'estate porto il cappello. | - | - | -
+n4-2-1 | ほしい | agg | i | volere (qualcosa) | 新[あたら]しい パソコン が ほしい です 。 | Vorrei un computer nuovo. | - | - | gr=hoshii
+n4-2-1 | 似合[にあ]う | verbo | godan | stare bene (a qualcuno) | その 服[ふく] 、 よく 似合[にあ]います ね 。 | Quel vestito ti sta proprio bene. | - | - | -
+n4-2-2 | 赤[あか]い | agg | i | rosso | 赤[あか]い かさ を 買[か]いました 。 | Ho comprato un ombrello rosso. | - | - | pcic=colori
+n4-2-2 | 青[あお]い | agg | i | blu; azzurro; verde (semafori) | 空[そら] が 青[あお]い です 。 | Il cielo è azzurro. | - | - | pcic=colori
+n4-2-2 | 白[しろ]い | agg | i | bianco | 白[しろ]い 車[くるま] が ほしい です 。 | Vorrei una macchina bianca. | - | - | pcic=colori
+n4-2-2 | 黒[くろ]い | agg | i | nero | 黒[くろ]い ねこ が います 。 | C'è un gatto nero. | - | - | pcic=colori
+n4-2-2 | 黄色[きいろ]い | agg | i | giallo | 黄色[きいろ]い 花[はな] が 咲[さ]いています 。 | Ci sono fiori gialli sbocciati. | - | - | pcic=colori
+n4-2-2 | 色[いろ] | sust | - | colore | 何[なに] 色[いろ] が 好[す]き です か 。 | Che colore ti piace? | - | - | pcic=colori
+n4-2-2 | 店員[てんいん] | sust | - | commesso | 店員[てんいん] に 聞[き]いて みます 。 | Provo a chiedere al commesso. | - | - | -
+n4-2-2 | 払[はら]う | verbo | godan | pagare | カード で 払[はら]って も いい です か 。 | Posso pagare con la carta? | - | - | gr=te-mo-ii
+n4-2-2 | 売[う]る | verbo | godan | vendere | この 店[みせ] は 古[ふる]い 本[ほん] を 売[う]っています 。 | Questo negozio vende libri usati. | - | - | -
+n4-2-2 | 値段[ねだん] | sust | - | prezzo | 値段[ねだん] が 高[たか]すぎます 。 | Il prezzo è troppo alto. | - | - | gr=sugiru
+n4-2-2 | 安[やす]すぎる | expr | ichidan | essere troppo economico | この 値段[ねだん] は 安[やす]すぎます ね 。 | Questo prezzo è fin troppo basso. | - | - | gr=sugiru;;note=Aggettivo senza い + すぎる = troppo.
+n4-2-2 | 選[えら]ぶ | verbo | godan | scegliere | 好[す]き な 色[いろ] を 選[えら]んで ください 。 | Scelga il colore che preferisce. | - | - | -
+n4-2-2 | デパート | sust | - | grande magazzino | デパート で プレゼント を 買[か]いました 。 | Ho comprato un regalo al grande magazzino. | - | - | -
+
+# ---------- Unità 3: 体 と 健康
+n4-3-1 | 体[からだ] | sust | - | corpo | 体[からだ] に 気[き]を つけて ください 。 | Abbi cura di te. | - | - | -
+n4-3-1 | 頭[あたま] | sust | - | testa | 頭[あたま] が 痛[いた]い です 。 | Ho mal di testa. | - | - | -
+n4-3-1 | 目[め] | sust | - | occhio | 目[め] が 疲[つか]れました 。 | Ho gli occhi stanchi. | - | - | -
+n4-3-1 | 耳[みみ] | sust | - | orecchio | 祖父[そふ] は 耳[みみ] が 遠[とお]い です 。 | Mio nonno ci sente poco. | - | - | -
+n4-3-1 | 口[くち] | sust | - | bocca | 口[くち] を 大[おお]きく 開[あ]けて ください 。 | Apra bene la bocca. | - | - | -
+n4-3-1 | 手[て] | sust | - | mano | 食事[しょくじ] の 前[まえ] に 手[て] を 洗[あら]います 。 | Prima di mangiare mi lavo le mani. | - | - | -
+n4-3-1 | 足[あし] | sust | - | piede; gamba | たくさん 歩[ある]いて 、 足[あし] が 痛[いた]い です 。 | Ho camminato molto e mi fanno male i piedi. | - | - | -
+n4-3-1 | お腹[なか] | sust | - | pancia; stomaco | お腹[なか] が すきました 。 | Ho fame. | - | o- | note=お腹がすく = avere fame.
+n4-3-1 | 痛[いた]い | agg | i | che fa male; doloroso | 歯[は] が 痛[いた]い です 。 | Mi fa male un dente. | - | - | -
+n4-3-1 | 疲[つか]れる | verbo | ichidan | stancarsi | 今日[きょう] は とても 疲[つか]れました 。 | Oggi mi sono stancato molto. | - | - | -
+n4-3-1 | 洗[あら]う | verbo | godan | lavare | 手[て] を 洗[あら]って ください 。 | Lavati le mani. | - | - | -
+n4-3-2 | 病気[びょうき] | sust | - | malattia | 病気[びょうき] で 学校[がっこう] を 休[やす]みました 。 | Sono stato assente da scuola per malattia. | - | - | -
+n4-3-2 | 風邪[かぜ] | sust | - | raffreddore | 風邪[かぜ] を ひきました 。 | Mi sono raffreddato. | - | - | note=風邪をひく = prendere il raffreddore. Lettura speciale.
+n4-3-2 | 熱[ねつ] | sust | - | febbre; calore | 熱[ねつ] が 三十八[さんじゅうはち] 度[ど] あります 。 | Ho trentotto di febbre. | - | - | -
+n4-3-2 | 薬[くすり] | sust | - | medicina | 一日[いちにち] 三[さん] 回[かい] 薬[くすり] を 飲[の]んで ください 。 | Prenda la medicina tre volte al giorno. | - | - | note=Le medicine si "bevono": 薬を飲む.
+n4-3-2 | 医者[いしゃ] | sust | - | medico | 医者[いしゃ] に 行[い]った ほうがいい です よ 。 | Faresti meglio ad andare dal medico. | - | -sha | gr=hou-ga-ii
+n4-3-2 | 大丈夫[だいじょうぶ] | agg | na | tutto bene; a posto | 大丈夫[だいじょうぶ] です か 。 | Va tutto bene? | - | - | -
+n4-3-2 | 気分[きぶん] | sust | - | stato d'animo; sentirsi | 気分[きぶん] が 悪[わる]い です 。 | Non mi sento bene. | - | - | -
+n4-3-2 | 治[なお]る | verbo | godan | guarire | 風邪[かぜ] は もう 治[なお]りました 。 | Il raffreddore è già passato. | - | - | -
+n4-3-2 | 寝[ね]る前[まえ]に | expr | - | prima di andare a letto | 寝[ね]る 前[まえ] に 歯[は] を みがきます 。 | Prima di andare a letto mi lavo i denti. | - | - | gr=mae-ni
+n4-3-2 | 歯[は] | sust | - | dente | 毎日[まいにち] 歯[は] を みがきます 。 | Mi lavo i denti ogni giorno. | - | - | -
+n4-3-2 | 心配[しんぱい]する | verbo | suru | preoccuparsi | 心配[しんぱい]しないで ください 。 | Non si preoccupi. | - | - | gr=naide-kudasai
+
+# ---------- Unità 4: 趣味 と 予定
+n4-4-1 | 予定[よてい] | sust | - | programma; impegno | 週末[しゅうまつ] の 予定[よてい] は 何[なん] です か 。 | Che programmi hai per il fine settimana? | - | - | -
+n4-4-1 | つもり | sust | - | intenzione | 夏休[なつやす]み に 日本[にほん] へ 行[い]く つもり です 。 | Nelle vacanze estive ho intenzione di andare in Giappone. | - | - | gr=tsumori
+n4-4-1 | 計画[けいかく] | sust | - | piano; progetto | 旅行[りょこう] の 計画[けいかく] を 立[た]てます 。 | Faccio il piano del viaggio. | - | - | -
+n4-4-1 | 練習[れんしゅう]する | verbo | suru | esercitarsi | 毎日[まいにち] ピアノ を 練習[れんしゅう]しています 。 | Mi esercito al pianoforte ogni giorno. | - | - | -
+n4-4-1 | 弾[ひ]く | verbo | godan | suonare (strumenti a corda o tastiera) | ギター を 弾[ひ]く こと が できます 。 | So suonare la chitarra. | - | - | gr=koto-ga-dekiru
+n4-4-1 | できる | verbo | ichidan | potere; saper fare; essere pronto | 日本語[にほんご] が 少[すこ]し できます 。 | So un po' di giapponese. | - | - | gr=koto-ga-dekiru
+n4-4-1 | 集[あつ]める | verbo | ichidan | raccogliere; collezionare | 古[ふる]い 切手[きって] を 集[あつ]めています 。 | Colleziono vecchi francobolli. | - | - | -
+n4-4-1 | 興味[きょうみ] | sust | - | interesse | 日本[にほん] の 文化[ぶんか] に 興味[きょうみ] が あります 。 | Mi interessa la cultura giapponese. | - | - | -
+n4-4-1 | 文化[ぶんか] | sust | - | cultura | 日本[にほん] の 文化[ぶんか] を 勉強[べんきょう]したい です 。 | Vorrei studiare la cultura giapponese. | - | - | -
+n4-4-2 | 誘[さそ]う | verbo | godan | invitare | 友[とも]だち を 映画[えいが] に 誘[さそ]いました 。 | Ho invitato un amico al cinema. | - | - | -
+n4-4-2 | 会[あ]う | verbo | godan | incontrare | 駅[えき] で 友[とも]だち に 会[あ]います 。 | Incontro un amico alla stazione. | - | - | note=Si costruisce con に: 友だちに会う.
+n4-4-2 | 約束[やくそく] | sust | - | promessa; appuntamento | 三[さん] 時[じ] に 約束[やくそく] が あります 。 | Alle tre ho un appuntamento. | - | - | -
+n4-4-2 | パーティー | sust | - | festa | 金曜日[きんようび] に パーティー を します 。 | Venerdì facciamo una festa. | - | - | -
+n4-4-2 | プレゼント | sust | - | regalo | 母[はは] に プレゼント を あげました 。 | Ho fatto un regalo a mia madre. | - | - | gr=ageru-morau
+n4-4-2 | あげる | verbo | ichidan | dare (a qualcun altro) | 妹[いもうと] に 本[ほん] を あげました 。 | Ho dato un libro a mia sorella. | - | - | gr=ageru-morau
+n4-4-2 | もらう | verbo | godan | ricevere | 友[とも]だち に 花[はな] を もらいました 。 | Ho ricevuto dei fiori da un amico. | - | - | gr=ageru-morau
+n4-4-2 | くれる | verbo | ichidan | dare (a me / alla mia cerchia) | 祖母[そぼ] が セーター を くれました 。 | La nonna mi ha regalato un maglione. | - | - | gr=ageru-morau
+n4-4-2 | 楽[たの]しみ | sust | - | piacere; non vedere l'ora | 旅行[りょこう] が 楽[たの]しみ です 。 | Non vedo l'ora del viaggio. | - | - | -
+
+# ---------- Unità 5: 仕事
+n4-5-1 | 会社[かいしゃ] | sust | - | azienda; ufficio | 会社[かいしゃ] は 駅[えき] から 近[ちか]い です 。 | L'azienda è vicina alla stazione. | - | - | pcic=lavoro
+n4-5-1 | 社長[しゃちょう] | sust | - | presidente (di un'azienda) | 社長[しゃちょう] は 今[いま] 会議[かいぎ] 中[ちゅう] です 。 | Il presidente adesso è in riunione. | - | - | pcic=lavoro
+n4-5-1 | 会議[かいぎ] | sust | - | riunione | 午後[ごご] 二[に] 時[じ] から 会議[かいぎ] が あります 。 | Dalle due del pomeriggio c'è una riunione. | - | - | pcic=lavoro
+n4-5-1 | 給料[きゅうりょう] | sust | - | stipendio | 給料[きゅうりょう] は 毎月[まいつき] 二十五[にじゅうご] 日[にち] です 。 | Lo stipendio arriva il venticinque di ogni mese. | - | - | pcic=lavoro
+n4-5-1 | 残業[ざんぎょう] | sust | - | straordinario | 今日[きょう] も 残業[ざんぎょう] です 。 | Anche oggi faccio gli straordinari. | - | - | pcic=lavoro
+n4-5-1 | 経験[けいけん] | sust | - | esperienza | 販売[はんばい] の 経験[けいけん] が あります 。 | Ho esperienza nelle vendite. | - | - | pcic=lavoro
+n4-5-1 | 説明[せつめい]する | verbo | suru | spiegare | 先生[せんせい] が 文法[ぶんぽう] を 説明[せつめい]しました 。 | L'insegnante ha spiegato la grammatica. | - | - | -
+n4-5-1 | 調[しら]べる | verbo | ichidan | cercare; verificare | インターネット で 調[しら]べました 。 | Ho cercato su internet. | - | - | -
+n4-5-1 | 続[つづ]ける | verbo | ichidan | continuare | 日本語[にほんご] の 勉強[べんきょう] を 続[つづ]けます 。 | Continuo a studiare giapponese. | - | - | -
+n4-5-1 | 手伝[てつだ]う | verbo | godan | aiutare | 引[ひ]っ越[こ]し を 手伝[てつだ]って くれません か 。 | Mi aiuteresti con il trasloco? | - | - | -
+n4-5-2 | 面接[めんせつ] | sust | - | colloquio | 明日[あした] 、 面接[めんせつ] が あります 。 | Domani ho un colloquio. | - | - | pcic=lavoro
+n4-5-2 | 準備[じゅんび]する | verbo | suru | preparare | 会議[かいぎ] の 準備[じゅんび] を しましょう 。 | Prepariamo la riunione. | - | - | -
+n4-5-2 | 必要[ひつよう] | agg | na | necessario | パスポート が 必要[ひつよう] です 。 | Serve il passaporto. | - | - | -
+n4-5-2 | 大切[たいせつ] | agg | na | importante; prezioso | 時間[じかん] は 大切[たいせつ] です 。 | Il tempo è prezioso. | - | - | -
+n4-5-2 | 失敗[しっぱい]する | verbo | suru | fallire; sbagliare | 試験[しけん] に 失敗[しっぱい]しました 。 | Sono stato bocciato all'esame. | - | - | -
+n4-5-2 | 間[ま]に合[あ]う | verbo | godan | fare in tempo | 急[いそ]げば 間[ま]に合[あ]います 。 | Se ti sbrighi, fai in tempo. | - | - | gr=ba
+n4-5-2 | 連絡[れんらく]する | verbo | suru | contattare | 後[あと] で 連絡[れんらく]します 。 | La contatto più tardi. | - | - | -
+n4-5-2 | 決[き]める | verbo | ichidan | decidere | 旅行[りょこう] の 日[ひ] を 決[き]めました 。 | Ho deciso il giorno del viaggio. | - | - | -
+n4-5-2 | 頑張[がんば]る | verbo | godan | impegnarsi; tenere duro | 試験[しけん] 、 頑張[がんば]って ください 。 | In bocca al lupo per l'esame! | - | - | -
+
+# ---------- Unità 6: 気持ち
+n4-6-1 | 嬉[うれ]しい | agg | i | felice; contento | 合格[ごうかく]して 、 とても 嬉[うれ]しい です 。 | Sono felicissimo di essere stato promosso. | - | - | -
+n4-6-1 | 悲[かな]しい | agg | i | triste | その 映画[えいが] は 悲[かな]しかった です 。 | Quel film era triste. | - | - | -
+n4-6-1 | 寂[さび]しい | agg | i | solo; malinconico | 家族[かぞく] に 会[あ]えなくて 寂[さび]しい です 。 | Mi sento solo perché non posso vedere la mia famiglia. | - | - | -
+n4-6-1 | 怖[こわ]い | agg | i | spaventoso; avere paura | 地震[じしん] は 怖[こわ]い です 。 | I terremoti fanno paura. | - | - | -
+n4-6-1 | 恥[は]ずかしい | agg | i | imbarazzante; vergognarsi | 人[ひと] の 前[まえ] で 話[はな]す の は 恥[は]ずかしい です 。 | Mi vergogno a parlare davanti alla gente. | - | - | -
+n4-6-1 | 怒[おこ]る | verbo | godan | arrabbiarsi | 父[ちち] は めったに 怒[おこ]りません 。 | Mio padre si arrabbia raramente. | - | - | -
+n4-6-1 | 笑[わら]う | verbo | godan | ridere; sorridere | みんな が 笑[わら]いました 。 | Tutti hanno riso. | - | - | -
+n4-6-1 | 泣[な]く | verbo | godan | piangere | 赤[あか]ちゃん が 泣[な]いています 。 | Il bebè sta piangendo. | - | - | -
+n4-6-1 | 気持[きも]ち | sust | - | sentimento; sensazione | 気持[きも]ち が いい です ね 。 | Che bella sensazione. | - | - | -
+n4-6-2 | 思[おも]う | verbo | godan | pensare; credere | 明日[あした] は 雨[あめ] が 降[ふ]る と 思[おも]います 。 | Penso che domani pioverà. | - | - | gr=to-omou
+n4-6-2 | 考[かんが]える | verbo | ichidan | pensare; riflettere | よく 考[かんが]えて から 決[き]めます 。 | Decido dopo averci pensato bene. | - | - | -
+n4-6-2 | 意見[いけん] | sust | - | opinione | あなた の 意見[いけん] を 聞[き]かせて ください 。 | Mi dica la sua opinione. | - | - | -
+n4-6-2 | 賛成[さんせい]する | verbo | suru | essere d'accordo | その 意見[いけん] に 賛成[さんせい]します 。 | Sono d'accordo con quell'opinione. | - | - | -
+n4-6-2 | 反対[はんたい]する | verbo | suru | essere contrario | 父[ちち] は 私[わたし] の 留学[りゅうがく] に 反対[はんたい]しました 。 | Mio padre era contrario al mio studio all'estero. | - | - | -
+n4-6-2 | たぶん | avv | - | probabilmente; forse | たぶん 明日[あした] は 晴[は]れる でしょう 。 | Probabilmente domani sarà sereno. | - | - | -
+n4-6-2 | 晴[は]れる | verbo | ichidan | rasserenarsi; essere sereno | 午後[ごご] から 晴[は]れました 。 | Dal pomeriggio si è rasserenato. | - | - | -
+n4-6-2 | 理由[りゆう] | sust | - | motivo | 遅[おく]れた 理由[りゆう] を 言[い]って ください 。 | Dica il motivo del ritardo. | - | - | -
+n4-6-2 | どうして | avv | - | perché? | どうして 日本語[にほんご] を 勉強[べんきょう]して います か 。 | Perché studi giapponese? | - | - | -
+
+# ---------- Unità 7: 住まい と サービス
+n4-7-1 | 引[ひ]っ越[こ]す | verbo | godan | traslocare | 来週[らいしゅう] 、 大阪[おおさか] に 引[ひ]っ越[こ]します 。 | La settimana prossima mi trasferisco a Osaka. | - | - | -
+n4-7-1 | 家賃[やちん] | sust | - | affitto | この アパート の 家賃[やちん] は 高[たか]い です 。 | L'affitto di questo appartamento è alto. | - | - | -
+n4-7-1 | アパート | sust | - | appartamento | 駅[えき] の 近[ちか]く の アパート に 住[す]んでいます 。 | Abito in un appartamento vicino alla stazione. | - | - | -
+n4-7-1 | 隣[となり] | sust | - | accanto; vicino di casa | 隣[となり] の 人[ひと] は 親切[しんせつ] です 。 | Il vicino di casa è gentile. | - | - | -
+n4-7-1 | ごみ | sust | - | spazzatura | ごみ は 月曜日[げつようび] に 出[だ]します 。 | La spazzatura si porta fuori il lunedì. | - | - | -
+n4-7-1 | 捨[す]てる | verbo | ichidan | buttare via | ここ に ごみ を 捨[す]てて は いけません 。 | Qui non si può buttare la spazzatura. | - | - | gr=te-wa-ikenai
+n4-7-1 | 掃除[そうじ]する | verbo | suru | pulire; fare le pulizie | 週末[しゅうまつ] に 部屋[へや] を 掃除[そうじ]します 。 | Nel fine settimana pulisco la stanza. | - | - | -
+n4-7-1 | 洗濯[せんたく]する | verbo | suru | fare il bucato | 毎朝[まいあさ] 洗濯[せんたく]します 。 | Faccio il bucato ogni mattina. | - | - | -
+n4-7-1 | 壊[こわ]れる | verbo | ichidan | rompersi | エアコン が 壊[こわ]れました 。 | Il condizionatore si è rotto. | - | - | -
+n4-7-1 | 直[なお]す | verbo | godan | riparare; correggere | 父[ちち] が 自転車[じてんしゃ] を 直[なお]して くれました 。 | Mio padre mi ha riparato la bicicletta. | - | - | -
+n4-7-2 | 市役所[しやくしょ] | sust | - | municipio | 市役所[しやくしょ] で 住所[じゅうしょ] を 登録[とうろく]します 。 | Registro l'indirizzo in municipio. | - | - | -
+n4-7-2 | 住所[じゅうしょ] | sust | - | indirizzo | ここ に 住所[じゅうしょ] と 名前[なまえ] を 書[か]いて ください 。 | Scriva qui indirizzo e nome. | - | - | -
+n4-7-2 | 書類[しょるい] | sust | - | documenti; moduli | この 書類[しょるい] に サイン を お願[ねが]い します 。 | Firmi questo documento, per favore. | - | - | -
+n4-7-2 | パスポート | sust | - | passaporto | パスポート を 見[み]せて ください 。 | Mi mostri il passaporto. | - | - | -
+n4-7-2 | 送[おく]る | verbo | godan | spedire; mandare; accompagnare | 国[くに] の 家族[かぞく] に 荷物[にもつ] を 送[おく]りました 。 | Ho spedito un pacco alla mia famiglia nel mio paese. | - | - | -
+n4-7-2 | 届[とど]く | verbo | godan | arrivare (di pacchi, lettere) | 荷物[にもつ] が 届[とど]きました 。 | È arrivato il pacco. | - | - | -
+n4-7-2 | 受付[うけつけ] | sust | - | reception; accettazione | 受付[うけつけ] で 名前[なまえ] を 言[い]って ください 。 | Dica il nome alla reception. | - | - | -
+n4-7-2 | 窓口[まどぐち] | sust | - | sportello | 三[さん] 番[ばん] の 窓口[まどぐち] へ どうぞ 。 | Prego, allo sportello numero tre. | - | - | -
+
+# ---------- Unità 8: 経験
+n4-8-1 | 経験[けいけん]する | verbo | suru | fare esperienza di; provare | いろいろ な 仕事[しごと] を 経験[けいけん]しました 。 | Ho fatto esperienza in vari lavori. | - | - | -
+n4-8-1 | 一度[いちど] | sust | - | una volta | 一度[いちど] 富士山[ふじさん] に 登[のぼ]った こと が あります 。 | Una volta sono salito sul Fuji. | - | - | gr=ta-koto
+n4-8-1 | 登[のぼ]る | verbo | godan | salire; scalare | 毎年[まいとし] 山[やま] に 登[のぼ]ります 。 | Ogni anno scalo una montagna. | - | - | -
+n4-8-1 | 初[はじ]めて | avv | - | per la prima volta | 初[はじ]めて すし を 食[た]べました 。 | Ho mangiato il sushi per la prima volta. | - | - | -
+n4-8-1 | 留学[りゅうがく]する | verbo | suru | studiare all'estero | 来年[らいねん] 、 日本[にほん] に 留学[りゅうがく]します 。 | L'anno prossimo vado a studiare in Giappone. | - | - | -
+n4-8-1 | お祭[まつ]り | sust | - | festa tradizionale; festival | 夏[なつ] に お祭[まつ]り が あります 。 | D'estate c'è il festival. | - | o- | -
+n4-8-1 | 着物[きもの] | sust | - | kimono | お祭[まつ]り で 着物[きもの] を 着[き]ました 。 | Al festival ho indossato il kimono. | - | - | -
+n4-8-1 | お寺[てら] | sust | - | tempio buddista | 京都[きょうと] に は お寺[てら] が たくさん あります 。 | A Kyoto ci sono tanti templi. | - | o- | -
+n4-8-1 | 神社[じんじゃ] | sust | - | santuario shintoista | お正月[しょうがつ] に 神社[じんじゃ] へ 行[い]きます 。 | A Capodanno vado al santuario. | - | - | -
+n4-8-2 | 思[おも]い出[で] | sust | - | ricordo | 日本[にほん] の 旅行[りょこう] は いい 思[おも]い出[で] です 。 | Il viaggio in Giappone è un bel ricordo. | - | - | -
+n4-8-2 | 忘[わす]れる | verbo | ichidan | dimenticare | 傘[かさ] を 電車[でんしゃ] に 忘[わす]れました 。 | Ho dimenticato l'ombrello sul treno. | - | - | -
+n4-8-2 | 覚[おぼ]える | verbo | ichidan | memorizzare; ricordare | 新[あたら]しい 漢字[かんじ] を 覚[おぼ]えます 。 | Memorizzo kanji nuovi. | - | - | -
+n4-8-2 | 昔[むかし] | sust | - | un tempo; anticamente | 昔[むかし] 、 この 町[まち] に 住[す]んでいました 。 | Un tempo abitavo in questa città. | - | - | -
+n4-8-2 | 子[こ]どもの時[とき] | expr | - | da bambino | 子[こ]ども の 時[とき] 、 よく 川[かわ] で 遊[あそ]びました 。 | Da bambino giocavo spesso al fiume. | - | - | gr=toki
+n4-8-2 | 時[とき] | sust | - | quando; tempo; momento | 暇[ひま] な 時[とき] 、 何[なに] を します か 。 | Che cosa fai quando hai tempo libero? | - | - | gr=toki;;id=時_とき
+n4-8-2 | 暇[ひま] | agg | na | libero (di tempo) | 今日[きょう] は 暇[ひま] です 。 | Oggi sono libero. | - | - | -
+n4-8-2 | 川[かわ] | sust | - | fiume | 川[かわ] で 魚[さかな] を 釣[つ]りました 。 | Ho pescato nel fiume. | - | - | -
+
+# ---------- Unità 9: 社会 と ニュース
+n4-9-1 | ニュース | sust | - | notizie; telegiornale | 毎朝[まいあさ] ニュース を 見[み]ます 。 | Ogni mattina guardo il telegiornale. | - | - | -
+n4-9-1 | 新聞[しんぶん] | sust | - | giornale | 父[ちち] は 毎朝[まいあさ] 新聞[しんぶん] を 読[よ]みます 。 | Mio padre legge il giornale ogni mattina. | - | - | -
+n4-9-1 | 地震[じしん] | sust | - | terremoto | 昨日[きのう] 小[ちい]さい 地震[じしん] が ありました 。 | Ieri c'è stato un piccolo terremoto. | - | - | -
+n4-9-1 | 台風[たいふう] | sust | - | tifone | 台風[たいふう] が 来[く]る そう です 。 | Dicono che arrivi un tifone. | - | - | gr=sou-densetsu
+n4-9-1 | 事故[じこ] | sust | - | incidente | 駅[えき] の 前[まえ] で 事故[じこ] が ありました 。 | C'è stato un incidente davanti alla stazione. | - | - | -
+n4-9-1 | 警察[けいさつ] | sust | - | polizia | 財布[さいふ] を なくして 、 警察[けいさつ] に 行[い]きました 。 | Ho perso il portafoglio e sono andato alla polizia. | - | - | -
+n4-9-1 | 世界[せかい] | sust | - | mondo | 世界[せかい] には いろいろ な 国[くに] が あります 。 | Nel mondo ci sono tanti paesi. | - | - | -
+n4-9-2 | 環境[かんきょう] | sust | - | ambiente | 環境[かんきょう] を 守[まも]りましょう 。 | Proteggiamo l'ambiente. | - | - | -
+n4-9-2 | 守[まも]る | verbo | godan | proteggere; rispettare (regole) | 規則[きそく] を 守[まも]って ください 。 | Rispetti le regole, per favore. | - | - | -
+n4-9-2 | 規則[きそく] | sust | - | regola | 学校[がっこう] の 規則[きそく] は 厳[きび]しい です 。 | Le regole della scuola sono severe. | - | - | -
+n4-9-2 | 増[ふ]える | verbo | ichidan | aumentare | 外国人[がいこくじん] の 観光客[かんこうきゃく] が 増[ふ]えました 。 | I turisti stranieri sono aumentati. | - | - | -
+n4-9-2 | 減[へ]る | verbo | godan | diminuire | 子[こ]ども の 数[かず] が 減[へ]っています 。 | Il numero di bambini sta diminuendo. | - | - | note=Verbo godan anche se finisce in -eru.
+n4-9-2 | 外国人[がいこくじん] | sust | - | straniero | この 町[まち] に は 外国人[がいこくじん] が 多[おお]い です 。 | In questa città ci sono molti stranieri. | - | -jin | pcic=paesi
+n4-9-2 | 多[おお]い | agg | i | numeroso; tanti | 東京[とうきょう] は 人[ひと] が 多[おお]い です 。 | A Tokyo c'è tanta gente. | - | - | -
+n4-9-2 | 少[すく]ない | agg | i | scarso; pochi | 田舎[いなか] は 人[ひと] が 少[すく]ない です 。 | In campagna c'è poca gente. | - | - | -
+n4-9-2 | 社会[しゃかい] | sust | - | società | 日本[にほん] の 社会[しゃかい] に ついて 調[しら]べます 。 | Faccio una ricerca sulla società giapponese. | - | - | -

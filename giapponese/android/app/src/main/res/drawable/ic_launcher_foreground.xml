@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icona: punto esclamativo rovesciato "¡" stilizzato in un fumetto -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,32h48a8,8 0,0 1,8 8v26a8,8 0,0 1,-8 8H50l-12,10v-10h-8a8,8 0,0 1,-8 -8V40a8,8 0,0 1,8 -8z" />
+    <path android:fillColor="#B91C1C"
+        android:pathData="M54,38a4,4 0,1 1,0 8a4,4 0,1 1,0 -8zM51,50h6l-1,18h-4z" />
+</vector>

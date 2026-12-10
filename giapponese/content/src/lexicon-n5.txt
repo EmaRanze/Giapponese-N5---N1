@@ -1,0 +1,278 @@
+# LESSICO N5 (giapponese) — contenuti originali, organizzati per lezione.
+# Formato: lezione | giapponese con furigana | categoria | classe | italiano (alternative con ;) | esempio | esempio IT | - | affissi | extra (k=v;;k=v)
+# Furigana: 漢字[かんじ] subito dopo i kanji. Nelle frasi le parole sono separate da spazi (nell'app non si vedono).
+# classe: godan | ichidan | suru | kuru (verbi) · i | na (aggettivi) · - (altro)
+# extra: note= ;; gr=grammatica ;; pcic=tema ;; romaji=romanizzazione speciale ;; alt=risposte alternative ;; forms=forme aggiuntive
+
+# ---------- Unità 1: あいさつ と 自己紹介
+n5-1-1 | こんにちは | expr | - | buongiorno; ciao (di giorno) | こんにちは 、 田中[たなか] さん 。 | Buongiorno, signor Tanaka. | - | - | romaji=konnichiwa;;note=La は finale si legge wa: è l'antica particella del tema.
+n5-1-1 | おはよう ございます | expr | - | buongiorno (di mattina) | 先生[せんせい] 、 おはよう ございます 。 | Buongiorno, professore. | - | - | note=Tra amici basta おはよう.
+n5-1-1 | こんばんは | expr | - | buonasera | こんばんは 、 お元気[げんき] です か 。 | Buonasera, come sta? | - | - | romaji=konbanwa
+n5-1-1 | さようなら | expr | - | arrivederci | 先生[せんせい] 、 さようなら 。 | Arrivederci, professore. | - | - | note=Ha un tono di separazione lunga: tra amici si dice じゃあ、また.
+n5-1-1 | ありがとう ございます | expr | - | grazie (cortese) | 本当[ほんとう] に ありがとう ございます 。 | Grazie davvero. | - | - | note=Tra amici basta ありがとう.
+n5-1-1 | すみません | expr | - | mi scusi; permesso; grazie (per il disturbo) | すみません 、 駅[えき] は どこ です か 。 | Mi scusi, dov'è la stazione? | - | - | -
+n5-1-1 | はい | inter | - | sì | はい 、 そう です 。 | Sì, è così. | - | - | -
+n5-1-1 | いいえ | inter | - | no | いいえ 、 学生[がくせい] じゃありません 。 | No, non sono studente. | - | - | -
+n5-1-1 | どうぞ | avv | - | prego; ecco a lei | どうぞ 、 入[はい]って ください 。 | Prego, entri pure. | - | - | -
+n5-1-1 | いただきます | expr | - | buon appetito (prima di mangiare) | みんな で 「 いただきます 」 と 言[い]います 。 | Tutti insieme diciamo "itadakimasu". | - | - | note=Letteralmente "ricevo (con gratitudine)". Dopo il pasto si dice ごちそうさまでした.
+n5-1-1 | ごちそうさまでした | expr | - | grazie per il pasto (alla fine) | おいしかった です 。 ごちそうさまでした 。 | Era buonissimo. Grazie per il pasto. | - | - | -
+n5-1-2 | はじめまして | expr | - | piacere (di conoscerla) | はじめまして 、 マリオ です 。 | Piacere, sono Mario. | - | - | -
+n5-1-2 | どうぞ よろしく お願[ねが]い します | expr | - | piacere; conto su di lei | どうぞ よろしく お願[ねが]い します 。 | Piacere di conoscerla. | - | - | note=Si dice alla fine di una presentazione.
+n5-1-2 | 私[わたし] | pron | - | io | 私[わたし] は イタリア人[じん] です 。 | Sono italiano. | - | - | gr=wa-desu
+n5-1-2 | あなた | pron | - | tu; Lei | あなた は 学生[がくせい] です か 。 | Sei uno studente? | - | - | note=Si usa poco: è più naturale chiamare la persona per nome + さん.
+n5-1-2 | 名前[なまえ] | sust | - | nome | お 名前[なまえ] は 何[なん] です か 。 | Come si chiama? | - | - | -
+n5-1-2 | 学生[がくせい] | sust | - | studente | 私[わたし] は 大学[だいがく] の 学生[がくせい] です 。 | Sono uno studente universitario. | - | - | gr=wa-desu
+n5-1-2 | 先生[せんせい] | sust | - | insegnante; professore; dottore | 田中[たなか] 先生[せんせい] は 日本人[にほんじん] です 。 | Il professor Tanaka è giapponese. | - | - | note=Non si usa per sé stessi: "sono insegnante" = 教師[きょうし] です.
+n5-1-2 | 日本[にほん] | sust | - | Giappone | 日本[にほん] へ 行[い]きます 。 | Vado in Giappone. | - | - | pcic=paesi
+n5-1-2 | 日本人[にほんじん] | sust | - | giapponese (persona) | 山田[やまだ] さん は 日本人[にほんじん] です 。 | Il signor Yamada è giapponese. | - | -jin | pcic=paesi
+n5-1-2 | イタリア | sust | - | Italia | イタリア から 来[き]ました 。 | Vengo dall'Italia. | - | - | pcic=paesi
+n5-1-2 | イタリア人[じん] | sust | - | italiano (persona) | マリオ さん は イタリア人[じん] です 。 | Mario è italiano. | - | -jin | pcic=paesi
+n5-1-2 | 国[くに] | sust | - | paese; nazione | お 国[くに] は どちら です か 。 | Di che paese è? | - | - | pcic=paesi
+n5-1-2 | 会社員[かいしゃいん] | sust | - | impiegato | 父[ちち] は 会社員[かいしゃいん] です 。 | Mio padre è impiegato. | - | - | pcic=lavoro
+n5-1-2 | 大学[だいがく] | sust | - | università | 東京[とうきょう] の 大学[だいがく] で 勉強[べんきょう]します 。 | Studio in un'università di Tokyo. | - | - | pcic=studio
+n5-1-2 | 友[とも]だち | sust | - | amico | 友[とも]だち と 映画[えいが] を 見[み]ます 。 | Guardo un film con un amico. | - | - | pcic=famiglia
+n5-1-2 | 何[なん]さい | expr | - | quanti anni? | 弟[おとうと] さん は 何[なん]さい です か 。 | Quanti anni ha tuo fratello minore? | - | - | -
+
+# ---------- Unità 2: 数 と 時間
+n5-2-1 | 一[いち] | num | - | uno | 一[いち] から 十[じゅう] まで 数[かぞ]えます 。 | Conto da uno a dieci. | - | - | -
+n5-2-1 | 二[に] | num | - | due | 二[に] 時[じ] に 会[あ]いましょう 。 | Vediamoci alle due. | - | - | -
+n5-2-1 | 三[さん] | num | - | tre | 三[さん] 時[じ] に 起[お]きました 。 | Mi sono alzato alle tre. | - | - | -
+n5-2-1 | 四[よん] | num | - | quattro | 四[よん] 時[じ] に 帰[かえ]ります 。 | Torno alle quattro. | - | - | note=Si legge anche し, ma si evita perché suona come "morte" (死). Alle quattro: よじ.
+n5-2-1 | 五[ご] | num | - | cinque | 五[ご] 時[じ] に 終[お]わります 。 | Finisce alle cinque. | - | - | -
+n5-2-1 | 六[ろく] | num | - | sei | 六[ろく] 時[じ] に 起[お]きます 。 | Mi alzo alle sei. | - | - | -
+n5-2-1 | 七[なな] | num | - | sette | 七[しち] 時[じ] に 朝[あさ]ごはん を 食[た]べます 。 | Faccio colazione alle sette. | - | - | note=Si legge anche しち (alle sette: しちじ).;;alt=しち
+n5-2-1 | 八[はち] | num | - | otto | 八[はち] 時[じ] に 学校[がっこう] へ 行[い]きます 。 | Vado a scuola alle otto. | - | - | -
+n5-2-1 | 九[きゅう] | num | - | nove | 九[く] 時[じ] から 仕事[しごと] です 。 | Lavoro dalle nove. | - | - | note=Alle nove si dice くじ.;;alt=く
+n5-2-1 | 十[じゅう] | num | - | dieci | 十[じゅう] 時[じ] に 寝[ね]ます 。 | Vado a letto alle dieci. | - | - | -
+n5-2-1 | 百[ひゃく] | num | - | cento | この ペン は 百[ひゃく] 円[えん] です 。 | Questa penna costa cento yen. | - | - | -
+n5-2-1 | 千[せん] | num | - | mille | この 本[ほん] は 千[せん] 円[えん] です 。 | Questo libro costa mille yen. | - | - | -
+n5-2-1 | 円[えん] | cont | - | yen (moneta) | ぜんぶ で 五百[ごひゃく] 円[えん] です 。 | In tutto sono cinquecento yen. | - | -en | -
+n5-2-1 | いくら | avv | - | quanto (costa)? | この かばん は いくら です か 。 | Quanto costa questa borsa? | - | - | pcic=acquisti
+n5-2-2 | 時[じ] | cont | - | ora (alle ...) | 今[いま] 何[なん] 時[じ] です か 。 | Che ore sono adesso? | - | -ji | note=Contatore delle ore: 一時 いちじ, 四時 よじ, 七時 しちじ, 九時 くじ.
+n5-2-2 | 分[ふん] | cont | - | minuto | 十[じゅっ]分[ぷん] 待[ま]って ください 。 | Aspetti dieci minuti. | - | -fun | note=Cambia suono: 一分 いっぷん, 三分 さんぷん, 十分 じゅっぷん.;;alt=ぷん
+n5-2-2 | 半[はん] | sust | - | mezzo; e mezza | 七[しち] 時[じ] 半[はん] に 起[お]きます 。 | Mi alzo alle sette e mezza. | - | - | -
+n5-2-2 | 今[いま] | sust | - | adesso | 今[いま] 、 忙[いそが]しい です 。 | Adesso sono occupato. | - | - | -
+n5-2-2 | 今日[きょう] | sust | - | oggi | 今日[きょう] は 月曜日[げつようび] です 。 | Oggi è lunedì. | - | - | note=Lettura speciale: non si legge こんにち.
+n5-2-2 | 明日[あした] | sust | - | domani | 明日[あした] 、 東京[とうきょう] へ 行[い]きます 。 | Domani vado a Tokyo. | - | - | -
+n5-2-2 | 昨日[きのう] | sust | - | ieri | 昨日[きのう] は 雨[あめ] でした 。 | Ieri pioveva. | - | - | -
+n5-2-2 | 午前[ごぜん] | sust | - | mattina (a.m.) | 午前[ごぜん] 十[じゅう] 時[じ] に 始[はじ]まります 。 | Comincia alle dieci di mattina. | - | - | -
+n5-2-2 | 午後[ごご] | sust | - | pomeriggio (p.m.) | 午後[ごご] は 図書館[としょかん] で 勉強[べんきょう]します 。 | Il pomeriggio studio in biblioteca. | - | - | -
+n5-2-2 | 年[とし] | sust | - | anno; età | 今年[ことし] は 日本[にほん] へ 行[い]きたい です 。 | Quest'anno vorrei andare in Giappone. | - | - | forms=今年
+n5-2-2 | 今年[ことし] | sust | - | quest'anno | 今年[ことし] 、 大学[だいがく] に 入[はい]りました 。 | Quest'anno sono entrato all'università. | - | - | -
+n5-2-2 | 誕生日[たんじょうび] | sust | - | compleanno | 誕生日[たんじょうび] は いつ です か 。 | Quando è il tuo compleanno? | - | - | -
+n5-2-2 | いつ | pron | - | quando? | 試験[しけん] は いつ です か 。 | Quando è l'esame? | - | - | -
+
+# ---------- Unità 3: 家族
+n5-3-1 | 家族[かぞく] | sust | - | famiglia | 私[わたし] の 家族[かぞく] は 四[よ]人[にん] です 。 | La mia famiglia è di quattro persone. | - | - | -
+n5-3-1 | 父[ちち] | sust | - | (mio) padre | 父[ちち] は 銀行[ぎんこう] で 働[はたら]いています 。 | Mio padre lavora in banca. | - | - | note=Per il padre degli altri si dice お父[とう]さん.
+n5-3-1 | 母[はは] | sust | - | (mia) madre | 母[はは] は 料理[りょうり] が 上手[じょうず] です 。 | Mia madre è brava a cucinare. | - | - | note=Per la madre degli altri: お母[かあ]さん.
+n5-3-1 | お父[とう]さん | sust | - | padre (di altri); papà | お父[とう]さん は お元気[げんき] です か 。 | Suo padre sta bene? | - | o-;;-san | -
+n5-3-1 | お母[かあ]さん | sust | - | madre (di altri); mamma | お母[かあ]さん 、 ただいま 。 | Mamma, sono a casa! | - | o-;;-san | -
+n5-3-1 | 兄[あに] | sust | - | (mio) fratello maggiore | 兄[あに] は 二十[にじゅう] さい です 。 | Mio fratello maggiore ha vent'anni. | - | - | note=Di altri: お兄[にい]さん.
+n5-3-1 | 姉[あね] | sust | - | (mia) sorella maggiore | 姉[あね] は 東京[とうきょう] に 住[す]んでいます 。 | Mia sorella maggiore abita a Tokyo. | - | - | note=Di altri: お姉[ねえ]さん.
+n5-3-1 | 弟[おとうと] | sust | - | fratello minore | 弟[おとうと] は 高校生[こうこうせい] です 。 | Mio fratello minore è liceale. | - | - | -
+n5-3-1 | 妹[いもうと] | sust | - | sorella minore | 妹[いもうと] は ピアノ が 好[す]き です 。 | A mia sorella minore piace il pianoforte. | - | - | -
+n5-3-1 | 子[こ]ども | sust | - | bambino; figlio | 子[こ]ども が 二[ふた]人[り] います 。 | Ho due figli. | - | - | -
+n5-3-1 | 人[ひと] | sust | - | persona | あの 人[ひと] は だれ です か 。 | Chi è quella persona? | - | - | -
+n5-3-1 | いる | verbo | ichidan | esserci (persone, animali); avere (familiari) | 兄弟[きょうだい] が います か 。 | Hai fratelli? | - | - | gr=aru-iru;;note=Per oggetti e piante si usa ある.
+n5-3-1 | 兄弟[きょうだい] | sust | - | fratelli (e sorelle) | 兄弟[きょうだい] は 三[さん]人[にん] です 。 | Siamo in tre fratelli. | - | - | -
+n5-3-2 | 大[おお]きい | agg | i | grande | 大[おお]きい 家[いえ] です ね 。 | È una casa grande, eh. | - | - | gr=aggettivi
+n5-3-2 | 小[ちい]さい | agg | i | piccolo | 小[ちい]さい 犬[いぬ] が います 。 | C'è un cane piccolo. | - | - | gr=aggettivi
+n5-3-2 | 高[たか]い | agg | i | alto; caro | この 時計[とけい] は 高[たか]い です 。 | Questo orologio è caro. | - | - | gr=aggettivi
+n5-3-2 | 安[やす]い | agg | i | economico | この 店[みせ] は 安[やす]い です 。 | Questo negozio è economico. | - | - | gr=aggettivi
+n5-3-2 | 新[あたら]しい | agg | i | nuovo | 新[あたら]しい 車[くるま] を 買[か]いました 。 | Ho comprato una macchina nuova. | - | - | gr=aggettivi
+n5-3-2 | 古[ふる]い | agg | i | vecchio (di cose) | これ は 古[ふる]い 写真[しゃしん] です 。 | Questa è una vecchia foto. | - | - | note=Per le persone anziane si usa 年[とし]を とった.
+n5-3-2 | 若[わか]い | agg | i | giovane | 先生[せんせい] は 若[わか]い です 。 | L'insegnante è giovane. | - | - | -
+n5-3-2 | 元気[げんき] | agg | na | in forma; vivace | 祖母[そぼ] は とても 元気[げんき] です 。 | Mia nonna è molto in forma. | - | - | gr=aggettivi;;note=お元気ですか = come sta?
+n5-3-2 | きれい | agg | na | bello; pulito | きれい な 花[はな] です ね 。 | Che bel fiore. | - | - | gr=aggettivi;;note=Finisce in い ma è un aggettivo in -na: きれいな花, きれいじゃない.
+n5-3-2 | 親切[しんせつ] | agg | na | gentile | 田中[たなか] さん は 親切[しんせつ] な 人[ひと] です 。 | Il signor Tanaka è una persona gentile. | - | - | gr=aggettivi
+n5-3-2 | 優[やさ]しい | agg | i | gentile; dolce | 姉[あね] は とても 優[やさ]しい です 。 | Mia sorella maggiore è molto dolce. | - | - | -
+n5-3-2 | 背[せ] | sust | - | statura; schiena | 兄[あに] は 背[せ] が 高[たか]い です 。 | Mio fratello maggiore è alto. | - | - | note=背が高い = essere alto (di statura).
+n5-3-2 | 髪[かみ] | sust | - | capelli | 妹[いもうと] は 髪[かみ] が 長[なが]い です 。 | Mia sorella minore ha i capelli lunghi. | - | - | -
+n5-3-2 | 長[なが]い | agg | i | lungo | この 川[かわ] は とても 長[なが]い です 。 | Questo fiume è molto lungo. | - | - | -
+n5-3-2 | 短[みじか]い | agg | i | corto | 夏休[なつやす]み は 短[みじか]い です 。 | Le vacanze estive sono corte. | - | - | -
+
+# ---------- Unità 4: 家
+n5-4-1 | 家[いえ] | sust | - | casa | 私[わたし] の 家[いえ] は 駅[えき] の 近[ちか]く に あります 。 | Casa mia è vicino alla stazione. | - | - | -
+n5-4-1 | 部屋[へや] | sust | - | stanza | 部屋[へや] に ベッド が あります 。 | Nella stanza c'è un letto. | - | - | note=Lettura speciale (jukujikun): non si legge ぶおく.
+n5-4-1 | 台所[だいどころ] | sust | - | cucina (stanza) | 母[はは] は 台所[だいどころ] に います 。 | Mia madre è in cucina. | - | - | -
+n5-4-1 | ベッド | sust | - | letto | ベッド の 上[うえ] に 猫[ねこ] が います 。 | Sul letto c'è un gatto. | - | - | -
+n5-4-1 | 机[つくえ] | sust | - | scrivania; banco | 机[つくえ] の 上[うえ] に 本[ほん] が あります 。 | Sulla scrivania c'è un libro. | - | - | -
+n5-4-1 | いす | sust | - | sedia | いす に 座[すわ]って ください 。 | Si sieda sulla sedia, prego. | - | - | -
+n5-4-1 | テレビ | sust | - | televisione | 夜[よる] テレビ を 見[み]ます 。 | La sera guardo la televisione. | - | - | -
+n5-4-1 | 窓[まど] | sust | - | finestra | 窓[まど] を 開[あ]けて ください 。 | Apra la finestra, per favore. | - | - | -
+n5-4-1 | ドア | sust | - | porta | ドア を 閉[し]めて ください 。 | Chiuda la porta, per favore. | - | - | -
+n5-4-1 | ある | verbo | godan | esserci (cose); avere | 近[ちか]く に コンビニ が あります 。 | Qui vicino c'è un minimarket. | - | - | gr=aru-iru;;note=Negativo piano irregolare: ない.
+n5-4-1 | 住[す]む | verbo | godan | abitare | 大阪[おおさか] に 住[す]んでいます 。 | Abito a Osaka. | - | - | gr=te-iru;;note=Si usa di solito 住んでいます.
+n5-4-1 | 広[ひろ]い | agg | i | spazioso; ampio | この 部屋[へや] は 広[ひろ]い です 。 | Questa stanza è spaziosa. | - | - | -
+n5-4-1 | 狭[せま]い | agg | i | stretto; piccolo (di spazi) | 私[わたし] の 部屋[へや] は 狭[せま]い です 。 | La mia stanza è piccola. | - | - | -
+n5-4-1 | 静[しず]か | agg | na | tranquillo; silenzioso | ここ は 静[しず]か な 町[まち] です 。 | Questa è una città tranquilla. | - | - | gr=aggettivi
+n5-4-2 | 上[うえ] | sust | - | sopra | テーブル の 上[うえ] に かぎ が あります 。 | Sul tavolo c'è la chiave. | - | - | gr=ichi
+n5-4-2 | 下[した] | sust | - | sotto | いす の 下[した] に かばん が あります 。 | Sotto la sedia c'è la borsa. | - | - | gr=ichi
+n5-4-2 | 中[なか] | sust | - | dentro | かばん の 中[なか] に 財布[さいふ] が あります 。 | Nella borsa c'è il portafoglio. | - | - | gr=ichi
+n5-4-2 | 前[まえ] | sust | - | davanti; prima | 駅[えき] の 前[まえ] で 待[ま]っています 。 | Ti aspetto davanti alla stazione. | - | - | gr=ichi
+n5-4-2 | 後[うし]ろ | sust | - | dietro | 家[いえ] の 後[うし]ろ に 山[やま] が あります 。 | Dietro casa c'è una montagna. | - | - | gr=ichi
+n5-4-2 | 横[よこ] | sust | - | accanto; di fianco | 銀行[ぎんこう] の 横[よこ] に 本屋[ほんや] が あります 。 | Accanto alla banca c'è una libreria. | - | - | gr=ichi
+n5-4-2 | 近[ちか]く | sust | - | vicinanze; vicino | 家[いえ] の 近[ちか]く に 公園[こうえん] が あります 。 | Vicino a casa c'è un parco. | - | - | -
+n5-4-2 | かぎ | sust | - | chiave | かぎ は どこ です か 。 | Dov'è la chiave? | - | - | -
+n5-4-2 | かばん | sust | - | borsa; cartella | 新[あたら]しい かばん を 買[か]いました 。 | Ho comprato una borsa nuova. | - | - | -
+n5-4-2 | 財布[さいふ] | sust | - | portafoglio | 財布[さいふ] を 忘[わす]れました 。 | Ho dimenticato il portafoglio. | - | - | -
+n5-4-2 | テーブル | sust | - | tavolo | テーブル の 上[うえ] に 花[はな] が あります 。 | Sul tavolo ci sono dei fiori. | - | - | -
+n5-4-2 | 猫[ねこ] | sust | - | gatto | 家[いえ] に 猫[ねこ] が 二[に]ひき います 。 | A casa ho due gatti. | - | - | -
+n5-4-2 | 犬[いぬ] | sust | - | cane | 公園[こうえん] に 犬[いぬ] が います 。 | Al parco c'è un cane. | - | - | -
+
+# ---------- Unità 5: 食べ物
+n5-5-1 | 食[た]べる | verbo | ichidan | mangiare | 毎朝[まいあさ] パン を 食[た]べます 。 | Ogni mattina mangio il pane. | - | - | gr=masu
+n5-5-1 | 飲[の]む | verbo | godan | bere | 水[みず] を 飲[の]みます 。 | Bevo acqua. | - | - | gr=masu
+n5-5-1 | ご飯[はん] | sust | - | riso cotto; pasto | 晩[ばん]ご飯[はん] は 何[なん] です か 。 | Che cosa c'è per cena? | - | go- | -
+n5-5-1 | パン | sust | - | pane | 朝[あさ] は パン と コーヒー です 。 | Al mattino pane e caffè. | - | - | -
+n5-5-1 | 水[みず] | sust | - | acqua | 水[みず] を ください 。 | Dell'acqua, per favore. | - | - | -
+n5-5-1 | お茶[ちゃ] | sust | - | tè (verde) | お茶[ちゃ] を 飲[の]みません か 。 | Beviamo un tè? | - | o- | -
+n5-5-1 | コーヒー | sust | - | caffè | 毎朝[まいあさ] コーヒー を 飲[の]みます 。 | Ogni mattina bevo il caffè. | - | - | -
+n5-5-1 | 牛乳[ぎゅうにゅう] | sust | - | latte | 牛乳[ぎゅうにゅう] を 買[か]って ください 。 | Compra il latte, per favore. | - | - | -
+n5-5-1 | 肉[にく] | sust | - | carne | 肉[にく] は あまり 食[た]べません 。 | Non mangio molta carne. | - | - | -
+n5-5-1 | 魚[さかな] | sust | - | pesce | 日本[にほん] の 魚[さかな] は おいしい です 。 | Il pesce giapponese è buono. | - | - | -
+n5-5-1 | 野菜[やさい] | sust | - | verdura | 毎日[まいにち] 野菜[やさい] を 食[た]べます 。 | Mangio verdura ogni giorno. | - | - | -
+n5-5-1 | 果物[くだもの] | sust | - | frutta | 果物[くだもの] が 好[す]き です 。 | Mi piace la frutta. | - | - | note=Lettura speciale: 果物 = くだもの.
+n5-5-1 | 卵[たまご] | sust | - | uovo | 卵[たまご] を 二[ふた]つ 買[か]いました 。 | Ho comprato due uova. | - | - | -
+n5-5-1 | 朝[あさ]ご飯[はん] | sust | - | colazione | 七[しち] 時[じ] に 朝[あさ]ご飯[はん] を 食[た]べます 。 | Faccio colazione alle sette. | - | - | -
+n5-5-1 | 昼[ひる]ご飯[はん] | sust | - | pranzo | 昼[ひる]ご飯[はん] は 学校[がっこう] で 食[た]べます 。 | Pranzo a scuola. | - | - | -
+n5-5-1 | 晩[ばん]ご飯[はん] | sust | - | cena | 晩[ばん]ご飯[はん] を 作[つく]ります 。 | Preparo la cena. | - | - | -
+n5-5-2 | おいしい | agg | i | buono; gustoso | この ラーメン は おいしい です ね 。 | Questo ramen è buono, eh. | - | - | -
+n5-5-2 | まずい | agg | i | cattivo (di sapore) | この コーヒー は まずい です 。 | Questo caffè è cattivo. | - | - | -
+n5-5-2 | 好[す]き | agg | na | piacere; preferito | 私[わたし] は すし が 好[す]き です 。 | Mi piace il sushi. | - | - | gr=suki;;note=Si costruisce con が: 〜が好きです.
+n5-5-2 | 嫌[きら]い | agg | na | non piacere; detestare | 弟[おとうと] は 野菜[やさい] が 嫌[きら]い です 。 | A mio fratello minore non piace la verdura. | - | - | gr=suki
+n5-5-2 | ください | expr | - | per favore (mi dia...) | コーヒー を 二[ふた]つ ください 。 | Due caffè, per favore. | - | - | gr=kudasai
+n5-5-2 | メニュー | sust | - | menù | メニュー を 見[み]せて ください 。 | Mi mostri il menù, per favore. | - | - | -
+n5-5-2 | 一[ひと]つ | num | - | uno (oggetto) | りんご を 一[ひと]つ ください 。 | Una mela, per favore. | - | -tsu | note=Numeri giapponesi per contare oggetti: ひとつ, ふたつ, みっつ…
+n5-5-2 | 二[ふた]つ | num | - | due (oggetti) | ケーキ を 二[ふた]つ ください 。 | Due torte, per favore. | - | -tsu | -
+n5-5-2 | 三[みっ]つ | num | - | tre (oggetti) | りんご を 三[みっ]つ 買[か]いました 。 | Ho comprato tre mele. | - | -tsu | -
+n5-5-2 | りんご | sust | - | mela | この りんご は 甘[あま]い です 。 | Questa mela è dolce. | - | - | -
+n5-5-2 | 甘[あま]い | agg | i | dolce | この ケーキ は とても 甘[あま]い です 。 | Questa torta è molto dolce. | - | - | -
+n5-5-2 | 辛[から]い | agg | i | piccante; salato | カレー は 少[すこ]し 辛[から]い です 。 | Il curry è un po' piccante. | - | - | -
+n5-5-2 | レストラン | sust | - | ristorante | 駅[えき] の 近[ちか]く の レストラン で 食[た]べました 。 | Ho mangiato in un ristorante vicino alla stazione. | - | - | -
+n5-5-2 | 作[つく]る | verbo | godan | fare; preparare; costruire | 母[はは] は 毎日[まいにち] 料理[りょうり] を 作[つく]ります 。 | Mia madre cucina ogni giorno. | - | - | -
+n5-5-2 | 料理[りょうり] | sust | - | cucina; piatto | 日本[にほん] 料理[りょうり] が 好[す]き です 。 | Mi piace la cucina giapponese. | - | - | -
+
+# ---------- Unità 6: 毎日の生活
+n5-6-1 | 起[お]きる | verbo | ichidan | alzarsi; svegliarsi | 毎朝[まいあさ] 六[ろく] 時[じ] に 起[お]きます 。 | Ogni mattina mi alzo alle sei. | - | - | gr=masu
+n5-6-1 | 寝[ね]る | verbo | ichidan | dormire; andare a letto | 十一[じゅういち] 時[じ] に 寝[ね]ます 。 | Vado a letto alle undici. | - | - | gr=masu
+n5-6-1 | 行[い]く | verbo | godan | andare | 明日[あした] 、 銀行[ぎんこう] へ 行[い]きます 。 | Domani vado in banca. | - | - | gr=masu;;note=Forma in -て irregolare: 行って.
+n5-6-1 | 来[く]る | verbo | kuru | venire | 友[とも]だち が 家[いえ] に 来[き]ます 。 | Un amico viene a casa. | - | - | gr=masu;;note=Irregolare: 来ます (きます), 来ない (こない).
+n5-6-1 | 帰[かえ]る | verbo | godan | tornare (a casa) | 六[ろく] 時[じ] に 家[いえ] に 帰[かえ]ります 。 | Torno a casa alle sei. | - | - | gr=masu;;note=Verbo godan anche se finisce in -eru: 帰ります, 帰らない.
+n5-6-1 | する | verbo | suru | fare | 毎日[まいにち] 宿題[しゅくだい] を します 。 | Faccio i compiti ogni giorno. | - | - | gr=masu
+n5-6-1 | 働[はたら]く | verbo | godan | lavorare | 兄[あに] は 病院[びょういん] で 働[はたら]いています 。 | Mio fratello maggiore lavora in ospedale. | - | - | gr=te-iru
+n5-6-1 | 毎日[まいにち] | sust | - | ogni giorno | 毎日[まいにち] 日本語[にほんご] を 勉強[べんきょう]します 。 | Studio giapponese ogni giorno. | - | - | -
+n5-6-1 | 朝[あさ] | sust | - | mattina | 朝[あさ] 、 コーヒー を 飲[の]みます 。 | Al mattino bevo il caffè. | - | - | -
+n5-6-1 | 夜[よる] | sust | - | sera; notte | 夜[よる] は 本[ほん] を 読[よ]みます 。 | La sera leggo. | - | - | -
+n5-6-1 | 毎朝[まいあさ] | sust | - | ogni mattina | 毎朝[まいあさ] シャワー を 浴[あ]びます 。 | Ogni mattina faccio la doccia. | - | - | -
+n5-6-1 | 仕事[しごと] | sust | - | lavoro | 仕事[しごと] は 九[く] 時[じ] から 五[ご] 時[じ] まで です 。 | Lavoro dalle nove alle cinque. | - | - | pcic=lavoro
+n5-6-1 | 始[はじ]まる | verbo | godan | cominciare (intransitivo) | 授業[じゅぎょう] は 九[く] 時[じ] に 始[はじ]まります 。 | La lezione comincia alle nove. | - | - | -
+n5-6-1 | 終[お]わる | verbo | godan | finire (intransitivo) | 仕事[しごと] は 六[ろく] 時[じ] に 終[お]わります 。 | Il lavoro finisce alle sei. | - | - | -
+n5-6-2 | 月曜日[げつようび] | sust | - | lunedì | 月曜日[げつようび] は 忙[いそが]しい です 。 | Il lunedì sono occupato. | - | -youbi | -
+n5-6-2 | 火曜日[かようび] | sust | - | martedì | 火曜日[かようび] に テスト が あります 。 | Martedì c'è un test. | - | -youbi | -
+n5-6-2 | 水曜日[すいようび] | sust | - | mercoledì | 水曜日[すいようび] に プール へ 行[い]きます 。 | Mercoledì vado in piscina. | - | -youbi | -
+n5-6-2 | 木曜日[もくようび] | sust | - | giovedì | 木曜日[もくようび] は 休[やす]み です 。 | Giovedì è giorno di riposo. | - | -youbi | -
+n5-6-2 | 金曜日[きんようび] | sust | - | venerdì | 金曜日[きんようび] の 夜[よる] 、 友[とも]だち と 飲[の]みます 。 | Venerdì sera bevo con gli amici. | - | -youbi | -
+n5-6-2 | 土曜日[どようび] | sust | - | sabato | 土曜日[どようび] に 買[か]い物[もの] を します 。 | Sabato faccio la spesa. | - | -youbi | -
+n5-6-2 | 日曜日[にちようび] | sust | - | domenica | 日曜日[にちようび] は 家[いえ] で 休[やす]みます 。 | La domenica mi riposo a casa. | - | -youbi | -
+n5-6-2 | 週末[しゅうまつ] | sust | - | fine settimana | 週末[しゅうまつ] は 何[なに] を します か 。 | Che cosa fai nel fine settimana? | - | - | -
+n5-6-2 | いつも | avv | - | sempre | いつも 電車[でんしゃ] で 会社[かいしゃ] へ 行[い]きます 。 | Vado sempre in ufficio in treno. | - | - | gr=hindo
+n5-6-2 | ときどき | avv | - | a volte | ときどき 映画[えいが] を 見[み]ます 。 | A volte guardo un film. | - | - | gr=hindo
+n5-6-2 | あまり | avv | - | non molto (con il negativo) | 肉[にく] は あまり 食[た]べません 。 | Non mangio molta carne. | - | - | gr=hindo
+n5-6-2 | 休[やす]む | verbo | godan | riposare; assentarsi | 日曜日[にちようび] は 家[いえ] で 休[やす]みます 。 | La domenica riposo a casa. | - | - | -
+n5-6-2 | 休[やす]み | sust | - | vacanza; riposo; giorno libero | 明日[あした] は 休[やす]み です 。 | Domani è giorno libero. | - | - | -
+n5-6-2 | 忙[いそが]しい | agg | i | occupato; impegnato | 今週[こんしゅう] は とても 忙[いそが]しい です 。 | Questa settimana sono molto occupato. | - | - | -
+n5-6-2 | 今週[こんしゅう] | sust | - | questa settimana | 今週[こんしゅう] は 雨[あめ] が 多[おお]い です 。 | Questa settimana piove spesso. | - | - | -
+
+# ---------- Unità 7: 町
+n5-7-1 | 駅[えき] | sust | - | stazione | 駅[えき] は どこ です か 。 | Dov'è la stazione? | - | - | -
+n5-7-1 | 店[みせ] | sust | - | negozio | この 店[みせ] は 十[じゅう] 時[じ] に 開[あ]きます 。 | Questo negozio apre alle dieci. | - | - | -
+n5-7-1 | 銀行[ぎんこう] | sust | - | banca | 銀行[ぎんこう] は 三[さん] 時[じ] まで です 。 | La banca è aperta fino alle tre. | - | - | -
+n5-7-1 | 病院[びょういん] | sust | - | ospedale | 病院[びょういん] は 駅[えき] の 前[まえ] に あります 。 | L'ospedale è davanti alla stazione. | - | - | -
+n5-7-1 | 学校[がっこう] | sust | - | scuola | 学校[がっこう] へ 歩[ある]いて 行[い]きます 。 | Vado a scuola a piedi. | - | - | -
+n5-7-1 | 公園[こうえん] | sust | - | parco | 公園[こうえん] で 散歩[さんぽ] します 。 | Passeggio al parco. | - | - | -
+n5-7-1 | 図書館[としょかん] | sust | - | biblioteca | 図書館[としょかん] で 本[ほん] を 借[か]ります 。 | Prendo in prestito libri in biblioteca. | - | - | -
+n5-7-1 | 郵便局[ゆうびんきょく] | sust | - | ufficio postale | 郵便局[ゆうびんきょく] で 切手[きって] を 買[か]います 。 | Compro i francobolli all'ufficio postale. | - | - | -
+n5-7-1 | コンビニ | sust | - | minimarket (aperto 24 ore) | コンビニ で お弁当[べんとう] を 買[か]いました 。 | Ho comprato un bentō al minimarket. | - | - | -
+n5-7-1 | どこ | pron | - | dove? | トイレ は どこ です か 。 | Dov'è il bagno? | - | - | gr=kosoado
+n5-7-1 | 町[まち] | sust | - | città; quartiere | 私[わたし] の 町[まち] は 小[ちい]さい です 。 | La mia città è piccola. | - | - | -
+n5-7-1 | 道[みち] | sust | - | strada | この 道[みち] を まっすぐ 行[い]って ください 。 | Vada dritto per questa strada. | - | - | -
+n5-7-1 | まっすぐ | avv | - | dritto | まっすぐ 行[い]って 、 右[みぎ] に 曲[ま]がって ください 。 | Vada dritto e giri a destra. | - | - | -
+n5-7-1 | 右[みぎ] | sust | - | destra | 銀行[ぎんこう] は 右[みぎ] に あります 。 | La banca è a destra. | - | - | -
+n5-7-1 | 左[ひだり] | sust | - | sinistra | 次[つぎ] の 角[かど] を 左[ひだり] に 曲[ま]がります 。 | Al prossimo angolo giro a sinistra. | - | - | -
+n5-7-2 | 電車[でんしゃ] | sust | - | treno | 電車[でんしゃ] で 京都[きょうと] へ 行[い]きます 。 | Vado a Kyoto in treno. | - | - | gr=de
+n5-7-2 | バス | sust | - | autobus | バス で 学校[がっこう] へ 行[い]きます 。 | Vado a scuola in autobus. | - | - | gr=de
+n5-7-2 | 車[くるま] | sust | - | automobile | 父[ちち] の 車[くるま] は 白[しろ] です 。 | La macchina di mio padre è bianca. | - | - | -
+n5-7-2 | 自転車[じてんしゃ] | sust | - | bicicletta | 自転車[じてんしゃ] で 大学[だいがく] へ 行[い]きます 。 | Vado all'università in bicicletta. | - | - | -
+n5-7-2 | 歩[ある]く | verbo | godan | camminare | 駅[えき] まで 歩[ある]きます 。 | Cammino fino alla stazione. | - | - | -
+n5-7-2 | 乗[の]る | verbo | godan | salire (su un mezzo); prendere | タクシー に 乗[の]りましょう 。 | Prendiamo un taxi. | - | - | note=Si costruisce con に: 電車に乗る.
+n5-7-2 | 買[か]う | verbo | godan | comprare | 本屋[ほんや] で 辞書[じしょ] を 買[か]いました 。 | Ho comprato un dizionario in libreria. | - | - | -
+n5-7-2 | 買[か]い物[もの] | sust | - | acquisti; spesa | デパート で 買[か]い物[もの] を します 。 | Faccio acquisti al grande magazzino. | - | - | -
+n5-7-2 | 遠[とお]い | agg | i | lontano | 駅[えき] は ここ から 遠[とお]い です か 。 | La stazione è lontana da qui? | - | - | -
+n5-7-2 | 近[ちか]い | agg | i | vicino | 学校[がっこう] は 家[いえ] から 近[ちか]い です 。 | La scuola è vicina a casa. | - | - | -
+n5-7-2 | 切符[きっぷ] | sust | - | biglietto | 東京[とうきょう] まで の 切符[きっぷ] を 買[か]います 。 | Compro un biglietto fino a Tokyo. | - | - | -
+n5-7-2 | お金[かね] | sust | - | denaro; soldi | お金[かね] が ありません 。 | Non ho soldi. | - | o- | -
+n5-7-2 | 本屋[ほんや] | sust | - | libreria | 本屋[ほんや] で 雑誌[ざっし] を 買[か]いました 。 | Ho comprato una rivista in libreria. | - | -ya | -
+
+# ---------- Unità 8: 学校
+n5-8-1 | 本[ほん] | sust | - | libro | この 本[ほん] は おもしろい です 。 | Questo libro è interessante. | - | - | -
+n5-8-1 | 日本語[にほんご] | sust | - | lingua giapponese | 日本語[にほんご] を 勉強[べんきょう]しています 。 | Sto studiando giapponese. | - | -go | pcic=paesi
+n5-8-1 | イタリア語[ご] | sust | - | lingua italiana | イタリア語[ご] を 教[おし]えています 。 | Insegno italiano. | - | -go | pcic=paesi
+n5-8-1 | 英語[えいご] | sust | - | inglese (lingua) | 英語[えいご] が 少[すこ]し 分[わ]かります 。 | Capisco un po' di inglese. | - | -go | pcic=paesi
+n5-8-1 | 勉強[べんきょう]する | verbo | suru | studiare | 図書館[としょかん] で 勉強[べんきょう]します 。 | Studio in biblioteca. | - | - | gr=masu
+n5-8-1 | 読[よ]む | verbo | godan | leggere | 毎晩[まいばん] 本[ほん] を 読[よ]みます 。 | Leggo ogni sera. | - | - | -
+n5-8-1 | 書[か]く | verbo | godan | scrivere | 名前[なまえ] を ここ に 書[か]いて ください 。 | Scriva qui il suo nome, per favore. | - | - | gr=te-kudasai
+n5-8-1 | 分[わ]かる | verbo | godan | capire | すみません 、 分[わ]かりません 。 | Mi scusi, non capisco. | - | - | note=Si costruisce con が: 日本語が分かります.
+n5-8-1 | 教[おし]える | verbo | ichidan | insegnare; dire (un'informazione) | 電話[でんわ] 番号[ばんごう] を 教[おし]えて ください 。 | Mi dica il suo numero di telefono, per favore. | - | - | -
+n5-8-1 | 宿題[しゅくだい] | sust | - | compiti | 宿題[しゅくだい] を 忘[わす]れました 。 | Ho dimenticato i compiti. | - | - | -
+n5-8-1 | 試験[しけん] | sust | - | esame | 明日[あした] は 日本語[にほんご] の 試験[しけん] です 。 | Domani c'è l'esame di giapponese. | - | - | -
+n5-8-1 | 漢字[かんじ] | sust | - | kanji (caratteri cinesi) | 漢字[かんじ] は むずかしい です が 、 おもしろい です 。 | I kanji sono difficili ma interessanti. | - | - | -
+n5-8-1 | むずかしい | agg | i | difficile | この 問題[もんだい] は むずかしい です 。 | Questo problema è difficile. | - | - | note=Si scrive anche 難しい.
+n5-8-1 | やさしい | agg | i | facile | テスト は やさしかった です 。 | Il test era facile. | - | - | note=Si scrive 易しい (facile); 優しい = gentile.
+n5-8-1 | 辞書[じしょ] | sust | - | dizionario | 辞書[じしょ] で 言葉[ことば] を 調[しら]べます 。 | Cerco le parole nel dizionario. | - | - | -
+n5-8-1 | 言葉[ことば] | sust | - | parola; lingua | この 言葉[ことば] の 意味[いみ] は 何[なん] です か 。 | Che cosa significa questa parola? | - | - | -
+n5-8-2 | 話[はな]す | verbo | godan | parlare | 日本語[にほんご] で 話[はな]して ください 。 | Parli in giapponese, per favore. | - | - | gr=te-kudasai
+n5-8-2 | 聞[き]く | verbo | godan | ascoltare; chiedere | 毎日[まいにち] 音楽[おんがく] を 聞[き]きます 。 | Ascolto musica ogni giorno. | - | - | -
+n5-8-2 | 言[い]う | verbo | godan | dire | もう 一度[いちど] 言[い]って ください 。 | Lo ripeta ancora una volta, per favore. | - | - | -
+n5-8-2 | 見[み]る | verbo | ichidan | guardare; vedere | 写真[しゃしん] を 見[み]て ください 。 | Guardi la foto, per favore. | - | - | gr=te-kudasai
+n5-8-2 | 電話[でんわ] | sust | - | telefono; telefonata | 夜[よる] 、 母[はは] に 電話[でんわ] します 。 | La sera telefono a mia madre. | - | - | -
+n5-8-2 | 手紙[てがみ] | sust | - | lettera | 友[とも]だち に 手紙[てがみ] を 書[か]きます 。 | Scrivo una lettera a un amico. | - | - | -
+n5-8-2 | 番号[ばんごう] | sust | - | numero | 電話[でんわ] 番号[ばんごう] は 何[なん]番[ばん] です か 。 | Qual è il suo numero di telefono? | - | - | -
+n5-8-2 | 質問[しつもん] | sust | - | domanda | 質問[しつもん] が あります 。 | Ho una domanda. | - | - | -
+n5-8-2 | 答[こた]える | verbo | ichidan | rispondere | 質問[しつもん] に 答[こた]えて ください 。 | Risponda alla domanda, per favore. | - | - | -
+n5-8-2 | 待[ま]つ | verbo | godan | aspettare | ちょっと 待[ま]って ください 。 | Aspetti un momento, per favore. | - | - | gr=te-kudasai
+n5-8-2 | 写真[しゃしん] | sust | - | foto | 家族[かぞく] の 写真[しゃしん] です 。 | È una foto della mia famiglia. | - | - | -
+
+# ---------- Unità 9: 趣味 と 天気
+n5-9-1 | 趣味[しゅみ] | sust | - | hobby | 私[わたし] の 趣味[しゅみ] は 料理[りょうり] です 。 | Il mio hobby è cucinare. | - | - | -
+n5-9-1 | 音楽[おんがく] | sust | - | musica | どんな 音楽[おんがく] が 好[す]き です か 。 | Che musica ti piace? | - | - | -
+n5-9-1 | 映画[えいが] | sust | - | film | 週末[しゅうまつ] に 映画[えいが] を 見[み]ました 。 | Nel fine settimana ho visto un film. | - | - | -
+n5-9-1 | スポーツ | sust | - | sport | スポーツ は 何[なに] が 好[す]き です か 。 | Che sport ti piace? | - | - | -
+n5-9-1 | サッカー | sust | - | calcio | 日曜日[にちようび] に サッカー を します 。 | La domenica gioco a calcio. | - | - | -
+n5-9-1 | 泳[およ]ぐ | verbo | godan | nuotare | 夏[なつ] は 海[うみ] で 泳[およ]ぎます 。 | D'estate nuoto al mare. | - | - | -
+n5-9-1 | 遊[あそ]ぶ | verbo | godan | giocare; divertirsi; uscire | 子[こ]ども たち は 公園[こうえん] で 遊[あそ]んでいます 。 | I bambini giocano al parco. | - | - | -
+n5-9-1 | 歌[うた]う | verbo | godan | cantare | カラオケ で 歌[うた]いましょう 。 | Cantiamo al karaoke! | - | - | gr=mashou
+n5-9-1 | 上手[じょうず] | agg | na | bravo (in qualcosa) | マリア さん は 歌[うた] が 上手[じょうず] です 。 | Maria canta bene. | - | - | gr=suki;;note=Non si usa per sé stessi: per sé si dice 得意[とくい].
+n5-9-1 | 下手[へた] | agg | na | negato; poco bravo | 私[わたし] は 料理[りょうり] が 下手[へた] です 。 | Sono negato in cucina. | - | - | gr=suki
+n5-9-1 | おもしろい | agg | i | interessante; divertente | この 映画[えいが] は おもしろかった です 。 | Questo film era divertente. | - | - | -
+n5-9-1 | 楽[たの]しい | agg | i | piacevole; divertente | 旅行[りょこう] は 楽[たの]しかった です 。 | Il viaggio è stato divertente. | - | - | -
+n5-9-1 | 一緒[いっしょ]に | avv | - | insieme | 一緒[いっしょ]に 行[い]きません か 。 | Perché non andiamo insieme? | - | - | gr=mashou
+n5-9-1 | 撮[と]る | verbo | godan | fotografare; scattare (una foto) | ここ で 写真[しゃしん] を 撮[と]って も いい です か 。 | Posso fare una foto qui? | - | - | gr=te-mo-ii
+n5-9-2 | 天気[てんき] | sust | - | tempo (atmosferico) | 今日[きょう] は いい 天気[てんき] です ね 。 | Oggi è bel tempo, eh. | - | - | -
+n5-9-2 | 雨[あめ] | sust | - | pioggia | 明日[あした] は 雨[あめ] が 降[ふ]ります 。 | Domani piove. | - | - | -
+n5-9-2 | 雪[ゆき] | sust | - | neve | 北海道[ほっかいどう] は 雪[ゆき] が 多[おお]い です 。 | In Hokkaidō nevica molto. | - | - | -
+n5-9-2 | 降[ふ]る | verbo | godan | cadere (pioggia, neve) | 雨[あめ] が 降[ふ]っています 。 | Sta piovendo. | - | - | gr=te-iru
+n5-9-2 | 暑[あつ]い | agg | i | caldo (clima) | 東京[とうきょう] の 夏[なつ] は 暑[あつ]い です 。 | L'estate di Tokyo è calda. | - | - | note=Per oggetti caldi si usa 熱[あつ]い.
+n5-9-2 | 寒[さむ]い | agg | i | freddo (clima) | 冬[ふゆ] は 寒[さむ]い です 。 | L'inverno è freddo. | - | - | -
+n5-9-2 | 暖[あたた]かい | agg | i | tiepido; caldo (piacevole) | 春[はる] は 暖[あたた]かい です 。 | La primavera è tiepida. | - | - | -
+n5-9-2 | 涼[すず]しい | agg | i | fresco | 秋[あき] は 涼[すず]しい です 。 | L'autunno è fresco. | - | - | -
+n5-9-2 | 春[はる] | sust | - | primavera | 春[はる] に 桜[さくら] が 咲[さ]きます 。 | In primavera fioriscono i ciliegi. | - | - | -
+n5-9-2 | 夏[なつ] | sust | - | estate | 夏[なつ] は 海[うみ] へ 行[い]きます 。 | D'estate vado al mare. | - | - | -
+n5-9-2 | 秋[あき] | sust | - | autunno | 秋[あき] の 山[やま] は きれい です 。 | Le montagne in autunno sono belle. | - | - | -
+n5-9-2 | 冬[ふゆ] | sust | - | inverno | 冬[ふゆ] は スキー を します 。 | D'inverno scio. | - | - | -
+n5-9-2 | 海[うみ] | sust | - | mare | 海[うみ] で 泳[およ]ぎました 。 | Ho nuotato al mare. | - | - | -
+n5-9-2 | 山[やま] | sust | - | montagna | 富士山[ふじさん] は 日本[にほん] で いちばん 高[たか]い 山[やま] です 。 | Il Fuji è la montagna più alta del Giappone. | - | - | -
+n5-9-2 | 花[はな] | sust | - | fiore | 庭[にわ] に 花[はな] が 咲[さ]いています 。 | In giardino ci sono fiori sbocciati. | - | - | -
+n5-9-2 | いい | agg | i | buono; bello | いい 天気[てんき] です ね 。 | Bel tempo, eh. | - | - | note=Irregolare: よくない, よかった.
+n5-9-2 | 悪[わる]い | agg | i | cattivo; brutto | 今日[きょう] は 天気[てんき] が 悪[わる]い です 。 | Oggi il tempo è brutto. | - | - | -

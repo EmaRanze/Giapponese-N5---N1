@@ -1,0 +1,112 @@
+name: Build e collaudo APK
+
+on:
+  push:
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: giapponese
+
+jobs:
+  verifica-e-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Agenti di verifica dei contenuti + test unitari
+        run: node tools/build-content.mjs
+
+      - name: Test end-to-end dell'interfaccia (Chromium)
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node tests/e2e/run.mjs
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Installa la piattaforma Android 17 (API 37)
+        shell: bash
+        run: |
+          set +e +o pipefail
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          # aggiorna gli strumenti SDK: le versioni vecchie non riconoscono i pacchetti "37.0"
+          yes 2>/dev/null | "$SDKM" --install "cmdline-tools;latest" > /dev/null
+          SDKM=$(ls -d "$ANDROID_HOME"/cmdline-tools/latest*/bin/sdkmanager | sort | tail -1)
+          echo "sdkmanager: $SDKM"
+          echo "Pacchetti Android 37 disponibili:"
+          "$SDKM" --list 2>/dev/null | grep -iE "platforms;android-37|build-tools;37|system-images;android-37" | head -20
+          for p in "platforms;android-37.0" "platforms;android-37"; do
+            if yes 2>/dev/null | "$SDKM" --install "$p" > /dev/null; then echo "Installato $p"; break; fi
+          done
+          yes 2>/dev/null | "$SDKM" --install "build-tools;37.0.0" > /dev/null
+          ls "$ANDROID_HOME/platforms"
+          exit 0
+
+      - name: Compila l'APK (target Android 17)
+        working-directory: giapponese/android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: giapponese-apk
+          path: giapponese/android/app/build/outputs/apk/debug/app-debug.apk
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rapporti-qualita
+          path: giapponese/reports/
+
+  collaudo-emulatore:
+    needs: verifica-e-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - api-level: '37.0'
+            target: google_apis_ps16k
+            nome: Android 17
+          - api-level: 30
+            target: google_apis
+            nome: Android 11
+    name: collaudo ${{ matrix.nome }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: giapponese-apk
+          path: giapponese/apk
+      - name: Abilita KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Installa ed esegui l'autodiagnosi su ${{ matrix.nome }}
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api-level }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          script: cd giapponese && bash tools/android-selftest.sh apk/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: collaudo-api-${{ matrix.api-level }}
+          path: giapponese/reports/
